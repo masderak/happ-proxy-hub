@@ -1,736 +1,19 @@
 {
-  "updated_at": "2026-12-17T15:46:57Z",
-  "count": 150,
+  "updated_at": "2026-12-17T18:11:39Z",
+  "count": 109,
   "stats": {
-    "all": 150,
-    "whitelist": 150,
-    "chatgpt": 138,
-    "gemini": 135,
+    "all": 109,
+    "whitelist": 107,
+    "chatgpt": 97,
+    "gemini": 92,
     "claude": 2
   },
   "nodes": [
     {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.128.66.32:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%231%20%5BReality%5D",
-      "host": "38.128.66.32",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #1",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 52
-    },
-    {
-      "uri": "vless://814bd064-544d-4255-a070-5705c03f6da9@67.220.73.204:18662?encryption=none&flow=xtls-rprx-vision&fp=&pbk=k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0&security=reality&sid=48050fab&sni=www.apple.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%232%20%5BReality%5D",
-      "host": "67.220.73.204",
-      "port": 18662,
-      "sni": "www.apple.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #2",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 53
-    },
-    {
-      "uri": "vless://814bd064-544d-4255-a070-5705c03f6da9@67.220.73.204:16016?security=reality&type=tcp&packetEncoding=xudp&sni=www.apple.com&fp=chrome&flow=xtls-rprx-vision&sid=48050fab&pbk=k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%233%20%5BReality%5D",
-      "host": "67.220.73.204",
-      "port": 16016,
-      "sni": "www.apple.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #3",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 64
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@142.214.215.218:52014?flow=xtls-rprx-vision&fp=chrome&path=/&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%234%20%5BReality%5D",
-      "host": "142.214.215.218",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #4",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 85
-    },
-    {
-      "uri": "vless://d2147855-9cea-445e-9e04-16e29f5cdbdb@5.161.16.83:443?security=reality&encryption=none&pbk=LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4&headerType=none&fp=chrome&type=tcp&sni=www.oracle.com&sid=bec997b2f7#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%235%20%5BReality%5D",
-      "host": "5.161.16.83",
-      "port": 443,
-      "sni": "www.oracle.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #5",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 87
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.111.38.60:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%236%20%5BReality%5D",
-      "host": "172.111.38.60",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #6",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 95
-    },
-    {
-      "uri": "vless://cdb5ab76-8610-45d9-b22d-dbb351e2b135@5.161.29.23:443?security=reality&encryption=none&pbk=IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.python.org&sid=f79125b987dc2e81#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%237%20%5BReality%5D",
-      "host": "5.161.29.23",
-      "port": 443,
-      "sni": "www.python.org",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #7",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 97
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.230.230.16:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%238%20%5BReality%5D",
-      "host": "185.230.230.16",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #8",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 108
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@23.154.136.150:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%239%20%5BReality%5D",
-      "host": "23.154.136.150",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #9",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 113
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@207.210.125.43:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2310%20%5BReality%5D",
-      "host": "207.210.125.43",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #10",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 114
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@67.220.95.205:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2311%20%5BReality%5D",
-      "host": "67.220.95.205",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #11",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 119
-    },
-    {
-      "uri": "vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&security=reality&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc&sid=#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2312%20%5BReality%5D",
-      "host": "47.253.226.114",
-      "port": 443,
-      "sni": "www.cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #12",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 119
-    },
-    {
-      "uri": "vless://a3d18bab-1760-4002-8d81-41cb3b9fa77a@199.195.254.136:27393?security=reality&encryption=none&pbk=QNCSQOamj8nmYHLUNfsQ9ZhwexU5eGUW3TiNGzCxl3w&headerType=none&fp=chrome&type=tcp&sni=www.apple.com&sid=a827c5c49e9bcf48#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2313%20%5BReality%5D",
-      "host": "199.195.254.136",
-      "port": 27393,
-      "sni": "www.apple.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #13",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 120
-    },
-    {
-      "uri": "vless://53a44f0c-a480-4042-802c-92e796ed77c9@216.219.92.181:25323?security=reality&encryption=none&pbk=MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn-usa.peregrine-sub.net&sid=9b4f3c3936a17085#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2314%20%5BReality%5D",
-      "host": "216.219.92.181",
-      "port": 25323,
-      "sni": "cdn-usa.peregrine-sub.net",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #14",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 122
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.186.7:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2315%20%5BReality%5D",
-      "host": "173.232.186.7",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #15",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 126
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@207.210.125.25:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2316%20%5BReality%5D",
-      "host": "207.210.125.25",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #16",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 142
-    },
-    {
-      "uri": "vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?security=reality&encryption=none&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&host=www.apple.com/?&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=a3a578ab#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2317%20%5BReality%5D",
-      "host": "185.95.231.156",
-      "port": 443,
-      "sni": "www.apple.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #17",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 157
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@207.210.125.16:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2318%20%5BReality%5D",
-      "host": "207.210.125.16",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #18",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 160
-    },
-    {
-      "uri": "vless://14c80e0e-f7ce-4991-94fc-99a1db4a9b1e@159.89.87.21:28190?encryption=none&flow=xtls-rprx-vision&security=reality&sni=aws.amazon.com&fp=chrome&pbk=ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno&type=tcp&headerType=none&host=#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2319%20%5BReality%5D",
-      "host": "159.89.87.21",
-      "port": 28190,
-      "sni": "aws.amazon.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #19",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 160
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@76.9.109.79:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2320%20%5BReality%5D",
-      "host": "76.9.109.79",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #20",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 167
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.215.133.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2321%20%5BReality%5D",
-      "host": "185.215.133.16",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #21",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 170
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@92.113.194.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2322%20%5BReality%5D",
-      "host": "92.113.194.7",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #22",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 170
-    },
-    {
-      "uri": "vless://408f08d0-898a-43ab-80b8-574c739ecfb1@198.46.187.31:52001?flow=xtls-rprx-vision&fp=chrome&path=/&pbk=BlGA_6mnhd_yhrrlaD48mnFsp4oZaI-TCC1RNoYSuis&security=reality&sid=ef48b69e71f89afb&sni=www.cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2323%20%5BReality%5D",
-      "host": "198.46.187.31",
-      "port": 52001,
-      "sni": "www.cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #23",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 175
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@216.122.186.34:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2324%20%5BReality%5D",
-      "host": "216.122.186.34",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #24",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 186
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.121.43.102:52014?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2325%20%5BReality%5D",
-      "host": "38.121.43.102",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #25",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 201
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.121.43.108:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2326%20%5BReality%5D",
-      "host": "38.121.43.108",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #26",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 206
-    },
-    {
-      "uri": "vless://052ff513-0ecd-42cd-b724-190fb42c67b4@23.238.110.6:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=apple.com&fp=chrome&security=reality&pbk=1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs&sid=b53f8b8c#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2327%20%5BReality%5D",
-      "host": "23.238.110.6",
-      "port": 443,
-      "sni": "apple.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #27",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 210
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.83.114.83:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2328%20%5BReality%5D",
-      "host": "38.83.114.83",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #28",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 216
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@45.43.206.160:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2329%20%5BReality%5D",
-      "host": "45.43.206.160",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #29",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 221
-    },
-    {
-      "uri": "vless://07a4351f-f5c8-4739-b70a-f76c08c9c9a0@38.145.220.193:443?security=reality&encryption=none&pbk=vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=446efed1ff571486#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2330%20%5BReality%5D",
-      "host": "38.145.220.193",
-      "port": 443,
-      "sni": "www.cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #30",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt"
-      ],
-      "ping": 231
-    },
-    {
-      "uri": "vless://0ef50eb6-5115-4809-8092-ae42e254aa83@216.167.119.178:40410?flow=xtls-rprx-vision&fp=firefox&pbk=wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw&security=reality&sid=d24288ca&sni=explore.amd.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2331%20%5BReality%5D",
-      "host": "216.167.119.178",
-      "port": 40410,
-      "sni": "explore.amd.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #31",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "gemini"
-      ],
-      "ping": 236
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.40.57.135:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2332%20%5BReality%5D",
-      "host": "149.40.57.135",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #32",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 248
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.116.34.7:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2333%20%5BReality%5D",
-      "host": "176.116.34.7",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #33",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 259
-    },
-    {
-      "uri": "vless://5d35fcae-4237-4793-a486-9d10288e2e88@173.249.207.201:443?security=reality&encryption=none&pbk=0W0qZu1-eOksQDK3kM8pcea-UzJNR4hRBY0XkPLNy2E&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=aws.amazon.com&sid=d1c51c91c8878dc1#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2334%20%5BReality%5D",
-      "host": "173.249.207.201",
-      "port": 443,
-      "sni": "aws.amazon.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #34",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 264
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@50.3.39.43:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2335%20%5BReality%5D",
-      "host": "50.3.39.43",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #35",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 277
-    },
-    {
-      "uri": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@45.144.112.55:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&security=reality&sid=c39cc7310a&sni=yahoo.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2336%20%5BReality%5D",
-      "host": "45.144.112.55",
-      "port": 443,
-      "sni": "yahoo.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #36",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 283
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.126.194.7:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%F0%9F%87%AC%F0%9F%87%A7%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B1%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F%20%231%20%5BReality%5D",
-      "host": "176.126.194.7",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Великобритания #1",
-      "country": "Великобритания",
-      "country_code": "GB",
-      "flag": "🇬🇧",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 331
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@162.251.61.47:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2337%20%5BReality%5D",
-      "host": "162.251.61.47",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #37",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt"
-      ],
-      "ping": 408
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.114.120.48:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%AC%F0%9F%87%A7%20%D0%A1%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5%20%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%BE%20%231%20%5BReality%5D",
-      "host": "38.114.120.48",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Соединенное Королевство #1",
-      "country": "Соединенное Королевство",
-      "country_code": "GB",
-      "flag": "🇬🇧",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 418
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.114.120.35:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%AC%F0%9F%87%A7%20%D0%A1%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5%20%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%BE%20%232%20%5BReality%5D",
-      "host": "38.114.120.35",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Соединенное Королевство #2",
-      "country": "Соединенное Королевство",
-      "country_code": "GB",
-      "flag": "🇬🇧",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 426
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.242.31.187:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%231%20%5BReality%5D",
-      "host": "151.242.31.187",
-      "port": 52014,
-      "sni": "cloudflare.com",
+      "uri": "vless://745ea82b-6b0b-4e43-9647-1e395cfe7b52@43.165.5.26:8443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=PazJ-i3AKotXVHr9rXwoh2Yb6oBUNED5AlVJi7ZwuGA&security=reality&sid=3a6b5256&sni=www.microsoft.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%231%20%5BReality%5D",
+      "host": "43.165.5.26",
+      "port": 8443,
+      "sni": "www.microsoft.com",
       "security": "reality",
       "protocol": "vless",
       "name": "ФРГ #1",
@@ -742,353 +25,13 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 433
+      "ping": 2218
     },
     {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.82.61.97:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%AC%F0%9F%87%A7%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B1%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F%20%232%20%5BReality%5D",
-      "host": "87.82.61.97",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Великобритания #2",
-      "country": "Великобритания",
-      "country_code": "GB",
-      "flag": "🇬🇧",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 435
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.23.165.43:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%231%20%5BReality%5D",
-      "host": "82.23.165.43",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Нидерланды #1",
-      "country": "Нидерланды",
-      "country_code": "NL",
-      "flag": "🇳🇱",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 436
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.82.61.106:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%AC%F0%9F%87%A7%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B1%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F%20%233%20%5BReality%5D",
-      "host": "87.82.61.106",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Великобритания #3",
-      "country": "Великобритания",
-      "country_code": "GB",
-      "flag": "🇬🇧",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 439
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.242.31.178:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%232%20%5BReality%5D",
-      "host": "151.242.31.178",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "ФРГ #2",
-      "country": "ФРГ",
-      "country_code": "DE",
-      "flag": "🇩🇪",
-      "whitelist": true,
-      "ai": [
-        "gemini"
-      ],
-      "ping": 439
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@188.166.109.59:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%232%20%5BReality%5D",
-      "host": "188.166.109.59",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Нидерланды #2",
-      "country": "Нидерланды",
-      "country_code": "NL",
-      "flag": "🇳🇱",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 440
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.114.120.181:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%AC%F0%9F%87%A7%20%D0%A1%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5%20%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%BE%20%233%20%5BReality%5D",
-      "host": "38.114.120.181",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Соединенное Королевство #3",
-      "country": "Соединенное Королевство",
-      "country_code": "GB",
-      "flag": "🇬🇧",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 444
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@95.155.131.52:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%233%20%5BReality%5D",
-      "host": "95.155.131.52",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Нидерланды #3",
-      "country": "Нидерланды",
-      "country_code": "NL",
-      "flag": "🇳🇱",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 448
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.242.31.34:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%233%20%5BReality%5D",
-      "host": "151.242.31.34",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "ФРГ #3",
-      "country": "ФРГ",
-      "country_code": "DE",
-      "flag": "🇩🇪",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 451
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@186.241.190.16:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%B9%F0%9F%87%AF%20%D0%A2%D0%B0%D0%B4%D0%B6%D0%B8%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD%20%231%20%5BReality%5D",
-      "host": "186.241.190.16",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Таджикистан #1",
-      "country": "Таджикистан",
-      "country_code": "TJ",
-      "flag": "🇹🇯",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 457
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.153.62.115:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%AC%F0%9F%87%A7%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B1%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F%20%234%20%5BReality%5D",
-      "host": "82.153.62.115",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Великобритания #4",
-      "country": "Великобритания",
-      "country_code": "GB",
-      "flag": "🇬🇧",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 460
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@186.241.190.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B9%F0%9F%87%AF%20%D0%A2%D0%B0%D0%B4%D0%B6%D0%B8%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD%20%232%20%5BReality%5D",
-      "host": "186.241.190.7",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Таджикистан #2",
-      "country": "Таджикистан",
-      "country_code": "TJ",
-      "flag": "🇹🇯",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 460
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@95.177.109.34:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%234%20%5BReality%5D",
-      "host": "95.177.109.34",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "ФРГ #4",
-      "country": "ФРГ",
-      "country_code": "DE",
-      "flag": "🇩🇪",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 463
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.82.206.16:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%F0%9F%87%B1%F0%9F%87%BB%20%D0%9B%D0%B0%D1%82%D0%B2%D0%B8%D1%8F%20%231%20%5BReality%5D",
-      "host": "87.82.206.16",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Латвия #1",
-      "country": "Латвия",
-      "country_code": "LV",
-      "flag": "🇱🇻",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 463
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@64.204.147.241:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&path=%2F#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%235%20%5BReality%5D",
-      "host": "64.204.147.241",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "ФРГ #5",
-      "country": "ФРГ",
-      "country_code": "DE",
-      "flag": "🇩🇪",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 465
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.52:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%A8%F0%9F%87%A6%20%D0%9A%D0%B0%D0%BD%D0%B0%D0%B4%D0%B0%20%231%20%5BReality%5D",
-      "host": "178.93.212.52",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Канада #1",
-      "country": "Канада",
-      "country_code": "CA",
-      "flag": "🇨🇦",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 468
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@64.204.147.70:52014/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%236%20%5BReality%5D",
-      "host": "64.204.147.70",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "ФРГ #6",
-      "country": "ФРГ",
-      "country_code": "DE",
-      "flag": "🇩🇪",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 468
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.16:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%B1%F0%9F%87%B9%20%D0%9B%D0%B8%D1%82%D0%B2%D0%B0%20%231%20%5BReality%5D",
-      "host": "87.86.208.16",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Литва #1",
-      "country": "Литва",
-      "country_code": "LT",
-      "flag": "🇱🇹",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 468
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.199.16:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%AE%F0%9F%87%B8%20%D0%98%D1%81%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F%20%231%20%5BReality%5D",
-      "host": "158.173.199.16",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Исландия #1",
-      "country": "Исландия",
-      "country_code": "IS",
-      "flag": "🇮🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 468
-    },
-    {
-      "uri": "vless://8a3f7f73-1959-46ce-8f04-1b657ea56715@43.165.7.185:443?security=reality&encryption=none&pbk=5MU2xZRm3k2e1hqcTQ5PZxtf1qQSC8GA5FW-Is0cTSQ&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=ef93f16f#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%237%20%5BReality%5D",
-      "host": "43.165.7.185",
+      "uri": "vless://f4e6c89d-42e8-4a96-9a29-99645f97f755@178.130.46.77:443?flow=xtls-rprx-vision&security=reality&sni=www.netlify.com&fp=firefox&pbk=3Z5GjsUKeiLet6VwOQAGtOWJIad-XDEfFXu58HBc6Do&sid=a0965d38b04e&encryption=none#%F0%9F%87%AA%F0%9F%87%AA%20%D0%AD%D1%81%D1%82%D0%BE%D0%BD%D0%B8%D1%8F%20%231%20%5BReality%5D",
+      "host": "178.130.46.77",
       "port": 443,
-      "sni": "www.microsoft.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "ФРГ #7",
-      "country": "ФРГ",
-      "country_code": "DE",
-      "flag": "🇩🇪",
-      "whitelist": true,
-      "ai": [
-        "chatgpt"
-      ],
-      "ping": 469
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.197.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20%D0%AD%D1%81%D1%82%D0%BE%D0%BD%D0%B8%D1%8F%20%231%20%5BReality%5D",
-      "host": "158.173.197.7",
-      "port": 52014,
-      "sni": "cloudflare.com",
+      "sni": "www.netlify.com",
       "security": "reality",
       "protocol": "vless",
       "name": "Эстония #1",
@@ -1100,304 +43,16 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 470
+      "ping": 667
     },
     {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.199.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%AE%F0%9F%87%B8%20%D0%98%D1%81%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F%20%232%20%5BReality%5D",
-      "host": "158.173.199.7",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Исландия #2",
-      "country": "Исландия",
-      "country_code": "IS",
-      "flag": "🇮🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 471
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@217.217.212.52:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%234%20%5BReality%5D",
-      "host": "217.217.212.52",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Нидерланды #4",
-      "country": "Нидерланды",
-      "country_code": "NL",
-      "flag": "🇳🇱",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 472
-    },
-    {
-      "uri": "vless://28148be2-61a7-4f36-8adb-030cc9f82bd0@62.210.24.143:32202?encryption=none&fp=&host=www.amazon.com&mode=auto&path=/G3EEoH63&pbk=bGe_-nAtOq6_w_2mv6pcmD8RzJP65Tti-vyMP2hAwDc&security=reality&sid=f57d8f26&sni=www.amazon.com&type=xhttp#%F0%9F%87%AB%F0%9F%87%B7%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20%231%20%5BReality%5D",
-      "host": "62.210.24.143",
-      "port": 32202,
-      "sni": "www.amazon.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Франция #1",
-      "country": "Франция",
-      "country_code": "FR",
-      "flag": "🇫🇷",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 473
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.198.7:52014/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B1%F0%9F%87%BA%20%D0%9B%D1%8E%D0%BA%D1%81%D0%B5%D0%BC%D0%B1%D1%83%D1%80%D0%B3%20%231%20%5BReality%5D",
-      "host": "158.173.198.7",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Люксембург #1",
-      "country": "Люксембург",
-      "country_code": "LU",
-      "flag": "🇱🇺",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 474
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@167.17.64.188:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20%232%20%5BReality%5D",
-      "host": "167.17.64.188",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Франция #2",
-      "country": "Франция",
-      "country_code": "FR",
-      "flag": "🇫🇷",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 476
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.196.71:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%B2%F0%9F%87%A9%20%D0%9C%D0%BE%D0%BB%D0%B4%D0%BE%D0%B2%D0%B0%20%231%20%5BReality%5D",
-      "host": "158.173.196.71",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Молдова #1",
-      "country": "Молдова",
-      "country_code": "MD",
-      "flag": "🇲🇩",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 477
-    },
-    {
-      "uri": "vless://9015f0bc-2053-4ca1-9b9b-a018b97b32d2@144.31.125.60:443?security=reality&encryption=none&pbk=SVgtyuD9khylgHuB0treGekxVSHPOS-wPZTNHUf6zj8&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.intel.com&sid=85c86a9863#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%238%20%5BReality%5D",
-      "host": "144.31.125.60",
-      "port": 443,
-      "sni": "www.intel.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "ФРГ #8",
-      "country": "ФРГ",
-      "country_code": "DE",
-      "flag": "🇩🇪",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 478
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.197.16:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20%D0%AD%D1%81%D1%82%D0%BE%D0%BD%D0%B8%D1%8F%20%232%20%5BReality%5D",
-      "host": "158.173.197.16",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Эстония #2",
-      "country": "Эстония",
-      "country_code": "EE",
-      "flag": "🇪🇪",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 479
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.99.189.133:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=firefox&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20%233%20%5BReality%5D",
-      "host": "172.99.189.133",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Франция #3",
-      "country": "Франция",
-      "country_code": "FR",
-      "flag": "🇫🇷",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 483
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.30:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%A7%F0%9F%87%AA%20%D0%91%D0%B5%D0%BB%D1%8C%D0%B3%D0%B8%D1%8F%20%231%20%5BReality%5D",
-      "host": "82.152.192.30",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Бельгия #1",
-      "country": "Бельгия",
-      "country_code": "BE",
-      "flag": "🇧🇪",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 484
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.153.233.25:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%AC%F0%9F%87%A7%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B1%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F%20%235%20%5BReality%5D",
-      "host": "82.153.233.25",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Великобритания #5",
-      "country": "Великобритания",
-      "country_code": "GB",
-      "flag": "🇬🇧",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 485
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.153.62.88:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%AC%F0%9F%87%A7%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B1%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F%20%236%20%5BReality%5D",
-      "host": "82.153.62.88",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Великобритания #6",
-      "country": "Великобритания",
-      "country_code": "GB",
-      "flag": "🇬🇧",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 487
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@79.127.141.110:52014?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%239%20%5BReality%5D",
-      "host": "79.127.141.110",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "ФРГ #9",
-      "country": "ФРГ",
-      "country_code": "DE",
-      "flag": "🇩🇪",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 488
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.198.16:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%B1%F0%9F%87%BA%20%D0%9B%D1%8E%D0%BA%D1%81%D0%B5%D0%BC%D0%B1%D1%83%D1%80%D0%B3%20%232%20%5BReality%5D",
-      "host": "158.173.198.16",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Люксембург #2",
-      "country": "Люксембург",
-      "country_code": "LU",
-      "flag": "🇱🇺",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 494
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@202.50.253.106:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%AE%F0%9F%87%B9%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%231%20%5BReality%5D",
-      "host": "202.50.253.106",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Италия #1",
-      "country": "Италия",
-      "country_code": "IT",
-      "flag": "🇮🇹",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 495
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.153.62.179:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%AC%F0%9F%87%A7%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B1%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F%20%237%20%5BReality%5D",
-      "host": "82.153.62.179",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Великобритания #7",
-      "country": "Великобритания",
-      "country_code": "GB",
-      "flag": "🇬🇧",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 497
-    },
-    {
-      "uri": "vless://745ea82b-6b0b-4e43-9647-1e395cfe7b52@43.165.5.26:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=PazJ-i3AKotXVHr9rXwoh2Yb6oBUNED5AlVJi7ZwuGA&security=reality&sid=3a6b5256&sni=www.microsoft.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%2310%20%5BReality%5D",
-      "host": "43.165.5.26",
+      "uri": "vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@144.31.157.93:8443?flow=xtls-rprx-vision&fp=chrome&pbk=8UHlz5Ih6x8v2_3-d63cHDxI2HwoAbJIwOzNqunY9Uc&security=reality&sid=fbcbe39a1765a63d&sni=qqq.oxaeprivett.online&type=tcp&encryption=none#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%232%20%5BReality%5D",
+      "host": "144.31.157.93",
       "port": 8443,
-      "sni": "www.microsoft.com",
+      "sni": "qqq.oxaeprivett.online",
       "security": "reality",
       "protocol": "vless",
-      "name": "ФРГ #10",
+      "name": "ФРГ #2",
       "country": "ФРГ",
       "country_code": "DE",
       "flag": "🇩🇪",
@@ -1406,121 +61,13 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 499
+      "ping": 726
     },
     {
-      "uri": "vless://30015d0e-c436-427f-81a7-cf00eb383586@188.40.20.154:8080?security=reality&encryption=none&pbk=TIdh1S4dJGGurVVbUSUn935zr2eVH7VKVxN90GBbC3k&fp=chrome&spx=/e987e7586d6b091&type=tcp&sni=beta.www.cloudflare.com&sid=02b5f434b264#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%2311%20%5BReality%5D",
-      "host": "188.40.20.154",
-      "port": 8080,
-      "sni": "beta.www.cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "ФРГ #11",
-      "country": "ФРГ",
-      "country_code": "DE",
-      "flag": "🇩🇪",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 499
-    },
-    {
-      "uri": "vless://30015d0e-c436-427f-81a7-cf00eb383586@gormesabzi.jafarghasemiturkk.ir:8080?security=reality&encryption=none&pbk=TIdh1S4dJGGurVVbUSUn935zr2eVH7VKVxN90GBbC3k&headerType=&fp=chrome&spx=/e987e7586d6b091&type=tcp&sni=beta.www.cloudflare.com&sid=02b5f434b264#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%2312%20%5BReality%5D",
-      "host": "gormesabzi.jafarghasemiturkk.ir",
-      "port": 8080,
-      "sni": "beta.www.cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "ФРГ #12",
-      "country": "ФРГ",
-      "country_code": "DE",
-      "flag": "🇩🇪",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 499
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.7:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%A7%F0%9F%87%AA%20%D0%91%D0%B5%D0%BB%D1%8C%D0%B3%D0%B8%D1%8F%20%232%20%5BReality%5D",
-      "host": "82.152.192.7",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Бельгия #2",
-      "country": "Бельгия",
-      "country_code": "BE",
-      "flag": "🇧🇪",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 500
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.208.178.7:52014/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%2313%20%5BReality%5D",
-      "host": "178.208.178.7",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "ФРГ #13",
-      "country": "ФРГ",
-      "country_code": "DE",
-      "flag": "🇩🇪",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 500
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@107.149.35.16:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%AB%F0%9F%87%AE%20%D0%A4%D0%B8%D0%BD%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8%D1%8F%20%231%20%5BReality%5D",
-      "host": "107.149.35.16",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Финляндия #1",
-      "country": "Финляндия",
-      "country_code": "FI",
-      "flag": "🇫🇮",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 511
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.95.224.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%B5%F0%9F%87%B1%20%D0%9F%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%20%231%20%5BReality%5D",
-      "host": "178.95.224.7",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Польша #1",
-      "country": "Польша",
-      "country_code": "PL",
-      "flag": "🇵🇱",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 514
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@217.216.246.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%231%20%5BReality%5D",
-      "host": "217.216.246.7",
-      "port": 52014,
-      "sni": "cloudflare.com",
+      "uri": "vless://b8cd379e-a275-4893-b6ee-4d45f8d36b9d@gm.omgcloud.ru:443?flow=xtls-rprx-vision&fp=chrome&pbk=itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI&security=reality&sni=gm.omgcloud.ru&type=tcp&encryption=none#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%231%20%5BReality%5D",
+      "host": "gm.omgcloud.ru",
+      "port": 443,
+      "sni": "gm.omgcloud.ru",
       "security": "reality",
       "protocol": "vless",
       "name": "Германия #1",
@@ -1532,34 +79,16 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 516
+      "ping": 911
     },
     {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@194.45.47.7:52014?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B8%F0%9F%87%AA%20%D0%A8%D0%B2%D0%B5%D1%86%D0%B8%D1%8F%20%231%20%5BReality%5D",
-      "host": "194.45.47.7",
-      "port": 52014,
-      "sni": "cloudflare.com",
+      "uri": "vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@153.52.85.142:8443?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.oxaeprivett.ru&security=reality&pbk=8UHlz5Ih6x8v2_3-d63cHDxI2HwoAbJIwOzNqunY9Uc&sid=fbcbe39a1765a63d&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%233%20%5BReality%5D",
+      "host": "153.52.85.142",
+      "port": 8443,
+      "sni": "www.oxaeprivett.ru",
       "security": "reality",
       "protocol": "vless",
-      "name": "Швеция #1",
-      "country": "Швеция",
-      "country_code": "SE",
-      "flag": "🇸🇪",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 516
-    },
-    {
-      "uri": "vless://9be4a83d-3717-418d-a845-e49147cf7d63@151.241.173.79:443?security=reality&encryption=none&pbk=2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=c0129ed0f372d951#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%2314%20%5BReality%5D",
-      "host": "151.241.173.79",
-      "port": 443,
-      "sni": "www.apple.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "ФРГ #14",
+      "name": "ФРГ #3",
       "country": "ФРГ",
       "country_code": "DE",
       "flag": "🇩🇪",
@@ -1568,178 +97,33 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 525
+      "ping": 945
     },
     {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.106:52014/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=chrome&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A8%F0%9F%87%AD%20%D0%A8%D0%B2%D0%B5%D0%B9%D1%86%D0%B0%D1%80%D0%B8%D1%8F%20%231%20%5BReality%5D",
-      "host": "178.83.209.106",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Швейцария #1",
-      "country": "Швейцария",
-      "country_code": "CH",
-      "flag": "🇨🇭",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 527
-    },
-    {
-      "uri": "vless://1e938e70-de83-4ab3-94dd-7413e5341366@151.241.173.112:443?flow=xtls-rprx-vision&fp=chrome&pbk=v5nETViDgQBMLUaX3SDx785goXpunHLMVTVQ-p-fTEk&security=reality&sid=8a8fb1485bee7c6b&sni=www.apple.com&spx=/&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%2315%20%5BReality%5D",
-      "host": "151.241.173.112",
+      "uri": "vless://bc058e69-0444-4c7b-98da-bd67f0b143da@130.12.242.106:443?security=reality&encryption=none&pbk=vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8&host=deepl.com/%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headertype=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=15affa0af66dfc79#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%231%20%5BReality%5D",
+      "host": "130.12.242.106",
       "port": 443,
-      "sni": "www.apple.com",
+      "sni": "deepl.com",
       "security": "reality",
       "protocol": "vless",
-      "name": "ФРГ #15",
-      "country": "ФРГ",
-      "country_code": "DE",
-      "flag": "🇩🇪",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 527
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.247.78.52:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%AA%F0%9F%87%B8%20%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F%20%231%20%5BReality%5D",
-      "host": "151.247.78.52",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Испания #1",
-      "country": "Испания",
-      "country_code": "ES",
-      "flag": "🇪🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 528
-    },
-    {
-      "uri": "vless://06971415-918a-4849-b164-459fcd62d3ec@104.105.95.195:65365?flow=xtls-rprx-vision&fp=chrome&pbk=U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU&security=reality&sid=1f2519bb96e5589c&sni=www.cloudflare.com&type=tcp#%F0%9F%87%AE%F0%9F%87%B9%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%232%20%5BReality%5D",
-      "host": "104.105.95.195",
-      "port": 65365,
-      "sni": "www.cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Италия #2",
-      "country": "Италия",
-      "country_code": "IT",
-      "flag": "🇮🇹",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 530
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@93.177.115.7:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%AA%F0%9F%87%B8%20%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F%20%232%20%5BReality%5D",
-      "host": "93.177.115.7",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Испания #2",
-      "country": "Испания",
-      "country_code": "ES",
-      "flag": "🇪🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 531
-    },
-    {
-      "uri": "vless://81cd8b38-b317-486b-a69c-2f826a37554e@195.123.221.36:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=VipZwLaadvfQx9wOY2H7YdTInaxy51QW56Bmfe2KQ24&security=reality&sid=946d06b6b1377d54&sni=gateway.icloud.com&type=tcp#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%235%20%5BReality%5D",
-      "host": "195.123.221.36",
-      "port": 443,
-      "sni": "gateway.icloud.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Нидерланды #5",
+      "name": "Нидерланды #1",
       "country": "Нидерланды",
       "country_code": "NL",
       "flag": "🇳🇱",
       "whitelist": true,
       "ai": [
-        "chatgpt",
-        "gemini"
+        "chatgpt"
       ],
-      "ping": 540
+      "ping": 4199
     },
     {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@93.177.115.43:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%AA%F0%9F%87%B8%20%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F%20%233%20%5BReality%5D",
-      "host": "93.177.115.43",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Испания #3",
-      "country": "Испания",
-      "country_code": "ES",
-      "flag": "🇪🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 540
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@202.50.253.133:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%AE%F0%9F%87%B9%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%233%20%5BReality%5D",
-      "host": "202.50.253.133",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Италия #3",
-      "country": "Италия",
-      "country_code": "IT",
-      "flag": "🇮🇹",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 541
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.168:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B8%F0%9F%87%AA%20%D0%A8%D0%B2%D0%B5%D1%86%D0%B8%D1%8F%20%232%20%5BReality%5D",
-      "host": "62.93.166.168",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Швеция #2",
-      "country": "Швеция",
-      "country_code": "SE",
-      "flag": "🇸🇪",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 544
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@46.105.222.153:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=adfstat.yandex.ru&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20%234%20%5BReality%5D",
+      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@46.105.222.153:8443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=adfstat.yandex.ru&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20%231%20%5BReality%5D",
       "host": "46.105.222.153",
       "port": 8443,
       "sni": "adfstat.yandex.ru",
       "security": "reality",
       "protocol": "vless",
-      "name": "Франция #4",
+      "name": "Франция #1",
       "country": "Франция",
       "country_code": "FR",
       "flag": "🇫🇷",
@@ -1748,62 +132,96 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 546
+      "ping": 688
     },
     {
-      "uri": "vless://dc2259c4-388e-4285-ba18-df619b6672b6@82.118.16.187:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=cd6065902eea7a02&pbk=R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU#%F0%9F%87%AE%F0%9F%87%B9%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%234%20%5BReality%5D",
-      "host": "82.118.16.187",
+      "uri": "vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?security=reality&encryption=none&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&headertype=none&type=tcp&flow=xtls-rprx-vision&sni=passport.yandex.ru&sid=e6&fp=chrome#%F0%9F%87%AB%F0%9F%87%B7%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20%232%20%5BReality%5D",
+      "host": "161.97.160.224",
       "port": 443,
-      "sni": "www.cloudflare.com",
+      "sni": "passport.yandex.ru",
       "security": "reality",
       "protocol": "vless",
-      "name": "Италия #4",
-      "country": "Италия",
-      "country_code": "IT",
-      "flag": "🇮🇹",
+      "name": "Франция #2",
+      "country": "Франция",
+      "country_code": "FR",
+      "flag": "🇫🇷",
       "whitelist": true,
-      "ai": [
-        "chatgpt"
-      ],
-      "ping": 549
+      "ai": [],
+      "ping": 823
     },
     {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.155:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B8%F0%9F%87%AA%20%D0%A8%D0%B2%D0%B5%D1%86%D0%B8%D1%8F%20%233%20%5BReality%5D",
-      "host": "62.93.166.155",
-      "port": 52014,
-      "sni": "cloudflare.com",
+      "uri": "vless://9015f0bc-2053-4ca1-9b9b-a018b97b32d2@144.31.125.60:443?security=reality&encryption=none&pbk=SVgtyuD9khylgHuB0treGekxVSHPOS-wPZTNHUf6zj8&headertype=none&type=tcp&flow=xtls-rprx-vision&sni=www.intel.com&sid=85c86a9863&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%234%20%5BReality%5D",
+      "host": "144.31.125.60",
+      "port": 443,
+      "sni": "www.intel.com",
       "security": "reality",
       "protocol": "vless",
-      "name": "Швеция #3",
-      "country": "Швеция",
-      "country_code": "SE",
-      "flag": "🇸🇪",
+      "name": "ФРГ #4",
+      "country": "ФРГ",
+      "country_code": "DE",
+      "flag": "🇩🇪",
       "whitelist": true,
       "ai": [
         "chatgpt",
         "gemini"
       ],
-      "ping": 549
+      "ping": 641
     },
     {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.132:52014?flow=xtls-rprx-vision&fp=chrome&host=cloudflare.com&path=/&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%B8%F0%9F%87%AA%20%D0%A8%D0%B2%D0%B5%D1%86%D0%B8%D1%8F%20%234%20%5BReality%5D",
-      "host": "62.93.166.132",
-      "port": 52014,
-      "sni": "cloudflare.com",
+      "uri": "vless://8a3f7f73-1959-46ce-8f04-1b657ea56715@43.165.7.185:443?security=reality&encryption=none&pbk=5MU2xZRm3k2e1hqcTQ5PZxtf1qQSC8GA5FW-Is0cTSQ&headertype=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=ef93f16f#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%235%20%5BReality%5D",
+      "host": "43.165.7.185",
+      "port": 443,
+      "sni": "www.microsoft.com",
       "security": "reality",
       "protocol": "vless",
-      "name": "Швеция #4",
-      "country": "Швеция",
-      "country_code": "SE",
-      "flag": "🇸🇪",
+      "name": "ФРГ #5",
+      "country": "ФРГ",
+      "country_code": "DE",
+      "flag": "🇩🇪",
       "whitelist": true,
       "ai": [
-        "gemini"
+        "chatgpt"
       ],
-      "ping": 550
+      "ping": 649
     },
     {
-      "uri": "vless://6acbb906-839c-47eb-971a-9a1c4181c0d2@88.218.42.25:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=WQKkH8fhUL1HScfGdaVTAtCS-F1D5f-7NJgJ2gdwRyU&security=reality&sid=9c16f325&sni=www.microsoft.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%232%20%5BReality%5D",
+      "uri": "vless://1e938e70-de83-4ab3-94dd-7413e5341366@151.241.173.112:443?flow=xtls-rprx-vision&fp=chrome&pbk=v5nETViDgQBMLUaX3SDx785goXpunHLMVTVQ-p-fTEk&security=reality&sid=8a8fb1485bee7c6b&sni=www.apple.com&spx=/&type=tcp&encryption=none#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%236%20%5BReality%5D",
+      "host": "151.241.173.112",
+      "port": 443,
+      "sni": "www.apple.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "ФРГ #6",
+      "country": "ФРГ",
+      "country_code": "DE",
+      "flag": "🇩🇪",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 677
+    },
+    {
+      "uri": "vless://8892e34a-339b-4526-b88d-cf68c516231c@152.70.58.201:443?security=reality&encryption=none&pbk=Hg_ivwbClYmR-SEHdoGgq4yEk6ltbjS5c4yiQRa4_28&headertype=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.nvidia.com&sid=52c723e0fad49689#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%232%20%5BReality%5D",
+      "host": "152.70.58.201",
+      "port": 443,
+      "sni": "www.nvidia.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Нидерланды #2",
+      "country": "Нидерланды",
+      "country_code": "NL",
+      "flag": "🇳🇱",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 708
+    },
+    {
+      "uri": "vless://6acbb906-839c-47eb-971a-9a1c4181c0d2@88.218.42.25:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=WQKkH8fhUL1HScfGdaVTAtCS-F1D5f-7NJgJ2gdwRyU&security=reality&sid=9c16f325&sni=www.microsoft.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%232%20%5BReality%5D",
       "host": "88.218.42.25",
       "port": 443,
       "sni": "www.microsoft.com",
@@ -1818,243 +236,13 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 557
+      "ping": 769
     },
     {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.142.16:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%AD%F0%9F%87%B7%20%D0%A5%D0%BE%D1%80%D0%B2%D0%B0%D1%82%D0%B8%D1%8F%20%231%20%5BReality%5D",
-      "host": "82.47.142.16",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Хорватия #1",
-      "country": "Хорватия",
-      "country_code": "HR",
-      "flag": "🇭🇷",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 563
-    },
-    {
-      "uri": "vless://adcaa148-7c66-4282-a81a-99ec8afa029d@82.118.19.153:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE&security=reality&sid=670ed9f350bd8ee0&sni=www.cloudflare.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%2316%20%5BReality%5D",
-      "host": "82.118.19.153",
+      "uri": "vless://07d78cd3-611b-45d9-a6fe-f167f4376940@77.92.157.140:443?security=reality&encryption=none&pbk=0yW5mXPaqjGM3mB9MXvGiR-reByjKFFFzuDrr6zb4Ck&headertype=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=wwwqa.microsoft.com&sid=69b5e8164bb0a4#%F0%9F%87%B9%F0%9F%87%B7%20%D0%A2%D1%83%D1%80%D1%86%D0%B8%D1%8F%20%231%20%5BReality%5D",
+      "host": "77.92.157.140",
       "port": 443,
-      "sni": "www.cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "ФРГ #16",
-      "country": "ФРГ",
-      "country_code": "DE",
-      "flag": "🇩🇪",
-      "whitelist": true,
-      "ai": [
-        "chatgpt"
-      ],
-      "ping": 567
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.142.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%AD%F0%9F%87%B7%20%D0%A5%D0%BE%D1%80%D0%B2%D0%B0%D1%82%D0%B8%D1%8F%20%232%20%5BReality%5D",
-      "host": "82.47.142.7",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Хорватия #2",
-      "country": "Хорватия",
-      "country_code": "HR",
-      "flag": "🇭🇷",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 595
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.150.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%B8%F0%9F%87%B0%20%D0%A1%D0%BB%D0%BE%D0%B2%D0%B0%D0%BA%D0%B8%D1%8F%20%231%20%5BReality%5D",
-      "host": "178.83.150.7",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Словакия #1",
-      "country": "Словакия",
-      "country_code": "SK",
-      "flag": "🇸🇰",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 600
-    },
-    {
-      "uri": "vless://ce8faf30-b1d6-4a53-95a0-8520dc609db3@85.208.69.43:33055?encryption=none&type=xhttp&security=reality&sni=yandex.ru&pbk=1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo&sid=77&mode=auto#%F0%9F%87%A8%F0%9F%87%AD%20%D0%A8%D0%B2%D0%B5%D0%B9%D1%86%D0%B0%D1%80%D0%B8%D1%8F%20%232%20%5BReality%5D",
-      "host": "85.208.69.43",
-      "port": 33055,
-      "sni": "yandex.ru",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Швейцария #2",
-      "country": "Швейцария",
-      "country_code": "CH",
-      "flag": "🇨🇭",
-      "whitelist": true,
-      "ai": [
-        "chatgpt"
-      ],
-      "ping": 602
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.245.115.7:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&path=%2F#%F0%9F%87%A7%F0%9F%87%B7%20%D0%91%D1%80%D0%B0%D0%B7%D0%B8%D0%BB%D0%B8%D1%8F%20%231%20%5BReality%5D",
-      "host": "151.245.115.7",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Бразилия #1",
-      "country": "Бразилия",
-      "country_code": "BR",
-      "flag": "🇧🇷",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 604
-    },
-    {
-      "uri": "vless://58c71bfc-ec29-4b4a-b255-b32d9bc4b125@38.125.120.177:443?security=reality&encryption=none&pbk=LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=472c65f5eb2cec18#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2338%20%5BReality%5D",
-      "host": "38.125.120.177",
-      "port": 443,
-      "sni": "www.apple.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #38",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 610
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@217.217.212.43:52014?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%236%20%5BReality%5D",
-      "host": "217.217.212.43",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Нидерланды #6",
-      "country": "Нидерланды",
-      "country_code": "NL",
-      "flag": "🇳🇱",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 616
-    },
-    {
-      "uri": "vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=chrome&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20%D0%AF%D0%BF%D0%BE%D0%BD%D0%B8%D1%8F%20%231%20%5BReality%5D",
-      "host": "103.137.215.121",
-      "port": 443,
-      "sni": "www.apple.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Япония #1",
-      "country": "Япония",
-      "country_code": "JP",
-      "flag": "🇯🇵",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 618
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@leviko-fi2936.shopingggg.ir:52014?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%AB%F0%9F%87%AE%20%D0%A4%D0%B8%D0%BD%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8%D1%8F%20%232%20%5BReality%5D",
-      "host": "leviko-fi2936.shopingggg.ir",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Финляндия #2",
-      "country": "Финляндия",
-      "country_code": "FI",
-      "flag": "🇫🇮",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 619
-    },
-    {
-      "uri": "vless://3716f057-f2d3-4924-8998-7a5729af7304@81.90.17.116:777?encryption=none&security=reality&sni=it.nvidia.com&fp=chrome&pbk=gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU&sid=8a0cce76&type=grpc&mode=gun&authority=&serviceName=#%F0%9F%87%B5%F0%9F%87%B1%20%D0%9F%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%20%232%20%5BReality%5D",
-      "host": "81.90.17.116",
-      "port": 777,
-      "sni": "it.nvidia.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Польша #2",
-      "country": "Польша",
-      "country_code": "PL",
-      "flag": "🇵🇱",
-      "whitelist": true,
-      "ai": [
-        "chatgpt"
-      ],
-      "ping": 628
-    },
-    {
-      "uri": "vless://8f704ed6-9a1a-4d04-94dd-1bff501716de@85.90.197.220:443?security=reality&encryption=none&pbk=biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=94acb54627612d43#%F0%9F%87%AC%F0%9F%87%B7%20%D0%93%D1%80%D0%B5%D1%86%D0%B8%D1%8F%20%231%20%5BReality%5D",
-      "host": "85.90.197.220",
-      "port": 443,
-      "sni": "www.cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Греция #1",
-      "country": "Греция",
-      "country_code": "GR",
-      "flag": "🇬🇷",
-      "whitelist": true,
-      "ai": [
-        "chatgpt"
-      ],
-      "ping": 665
-    },
-    {
-      "uri": "vless://30371d35-af2a-4ed4-a7c7-d45a03a37a4d@72.57.78.170:443?encryption=none&fp=&mode=auto&path=%2F_next%2Fstatic%2Fchunks%2Ffca6e13b84a56e74-47a74c7d.js%2F%3FTelegram%E2%80%94V2ray_confiig%E2%80%94V2ray_confiig%E2%80%94V2ray_confiig%E2%80%94V2ray_confiig&pbk=AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y&security=reality&sid=fced7dc1d1f38b1e&sni=www.samsung.com&type=xhttp#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%237%20%5BReality%5D",
-      "host": "72.57.78.170",
-      "port": 443,
-      "sni": "www.samsung.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Нидерланды #7",
-      "country": "Нидерланды",
-      "country_code": "NL",
-      "flag": "🇳🇱",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 669
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@168.222.66.16:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%B9%F0%9F%87%B7%20%D0%A2%D1%83%D1%80%D1%86%D0%B8%D1%8F%20%231%20%5BReality%5D",
-      "host": "168.222.66.16",
-      "port": 52014,
-      "sni": "cloudflare.com",
+      "sni": "wwwqa.microsoft.com",
       "security": "reality",
       "protocol": "vless",
       "name": "Турция #1",
@@ -2066,207 +254,13 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 669
+      "ping": 1420
     },
     {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.179.16:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%AC%F0%9F%87%B7%20%D0%93%D1%80%D0%B5%D1%86%D0%B8%D1%8F%20%232%20%5BReality%5D",
-      "host": "82.47.179.16",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Греция #2",
-      "country": "Греция",
-      "country_code": "GR",
-      "flag": "🇬🇷",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 706
-    },
-    {
-      "uri": "vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?security=reality&encryption=none&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=passport.yandex.ru&sid=e6#%F0%9F%87%AB%F0%9F%87%B7%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20%235%20%5BReality%5D",
-      "host": "161.97.160.224",
+      "uri": "vless://a9cd49f0-72cf-4f97-bf68-7920ed49dab8@sawyers-debrief.sports-streams.org:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headertype=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.samsung.com#%F0%9F%87%B9%F0%9F%87%B7%20%D0%A2%D1%83%D1%80%D1%86%D0%B8%D1%8F%20%232%20%5BReality%5D",
+      "host": "sawyers-debrief.sports-streams.org",
       "port": 443,
-      "sni": "passport.yandex.ru",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Франция #5",
-      "country": "Франция",
-      "country_code": "FR",
-      "flag": "🇫🇷",
-      "whitelist": true,
-      "ai": [],
-      "ping": 739
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.179.25:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%F0%9F%87%AC%F0%9F%87%B7%20%D0%93%D1%80%D0%B5%D1%86%D0%B8%D1%8F%20%233%20%5BReality%5D",
-      "host": "82.47.179.25",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Греция #3",
-      "country": "Греция",
-      "country_code": "GR",
-      "flag": "🇬🇷",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 763
-    },
-    {
-      "uri": "vless://3a01987c-3c82-410f-aee8-73a839456dfe@se.shahankhan.ir:443?fp=chrome&pbk=WIglzuPsw6FmC--NB7eQ-KcSvYEFSF-y_iMn7WxYMWQ&spx=/67ed07bcf330ea5&security=reality&flow=xtls-rprx-vision&type=tcp&sid=48f26c013f&sni=www.cloudflare.com&encryption=none&headerType=none#%F0%9F%87%AB%F0%9F%87%B7%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20%236%20%5BReality%5D",
-      "host": "se.shahankhan.ir",
-      "port": 443,
-      "sni": "www.cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Франция #6",
-      "country": "Франция",
-      "country_code": "FR",
-      "flag": "🇫🇷",
-      "whitelist": true,
-      "ai": [
-        "chatgpt"
-      ],
-      "ping": 807
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@155.117.141.7:52014/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=random&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&packetEncoding=xudp#%F0%9F%87%AE%F0%9F%87%B3%20%D0%98%D0%BD%D0%B4%D0%B8%D1%8F%20%231%20%5BReality%5D",
-      "host": "155.117.141.7",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Индия #1",
-      "country": "Индия",
-      "country_code": "IN",
-      "flag": "🇮🇳",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 809
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.247.44.16:52014/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=random&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&packetEncoding=xudp#%F0%9F%87%AD%F0%9F%87%B0%20%D0%93%D0%BE%D0%BD%D0%BA%D0%BE%D0%BD%D0%B3%2C%20%D0%9E%D1%81%D0%BE%D0%B1%D1%8B%D0%B9%20%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9%20%D0%A0%D0%B0%D0%B9%D0%BE%D0%BD%20%D0%9A%D0%B8%D1%82%D0%B0%D1%8F%20%231%20%5BReality%5D",
-      "host": "151.247.44.16",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Гонконг, Особый Административный Район Китая #1",
-      "country": "Гонконг, Особый Административный Район Китая",
-      "country_code": "HK",
-      "flag": "🇭🇰",
-      "whitelist": true,
-      "ai": [
-        "gemini",
-        "claude"
-      ],
-      "ping": 865
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B8%F0%9F%87%AC%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20%231%20%5BReality%5D",
-      "host": "149.88.106.72",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Сингапур #1",
-      "country": "Сингапур",
-      "country_code": "SG",
-      "flag": "🇸🇬",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 870
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.247.44.7:52014/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=random&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&packetEncoding=xudp#%F0%9F%87%AD%F0%9F%87%B0%20%D0%93%D0%BE%D0%BD%D0%BA%D0%BE%D0%BD%D0%B3%2C%20%D0%9E%D1%81%D0%BE%D0%B1%D1%8B%D0%B9%20%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9%20%D0%A0%D0%B0%D0%B9%D0%BE%D0%BD%20%D0%9A%D0%B8%D1%82%D0%B0%D1%8F%20%232%20%5BReality%5D",
-      "host": "151.247.44.7",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Гонконг, Особый Административный Район Китая #2",
-      "country": "Гонконг, Особый Административный Район Китая",
-      "country_code": "HK",
-      "flag": "🇭🇰",
-      "whitelist": true,
-      "ai": [
-        "gemini",
-        "claude"
-      ],
-      "ping": 873
-    },
-    {
-      "uri": "vless://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@178.212.35.198:443?alpn=h3&fp=chrome&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q&security=reality&sid=6bdc8320&sni=www.cloudflare.com&type=tcp#%F0%9F%87%AE%F0%9F%87%B3%20%D0%98%D0%BD%D0%B4%D0%B8%D1%8F%20%232%20%5BReality%5D",
-      "host": "178.212.35.198",
-      "port": 443,
-      "sni": "www.cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Индия #2",
-      "country": "Индия",
-      "country_code": "IN",
-      "flag": "🇮🇳",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 895
-    },
-    {
-      "uri": "vless://753c69a3-c2c5-42fc-b212-d65be44eff11@186.244.245.117:443?security=reality&encryption=none&pbk=MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=c5265be9bcd5c30c#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2339%20%5BReality%5D",
-      "host": "186.244.245.117",
-      "port": 443,
-      "sni": "gateway.icloud.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #39",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 923
-    },
-    {
-      "uri": "vless://08e8f802-15b1-4874-8ed5-724a869a359e@163.128.99.186:443?security=reality&encryption=none&pbk=PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=52cec7b7cc6880ad#%F0%9F%87%B8%F0%9F%87%AC%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20%232%20%5BReality%5D",
-      "host": "163.128.99.186",
-      "port": 443,
-      "sni": "www.apple.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Сингапур #2",
-      "country": "Сингапур",
-      "country_code": "SG",
-      "flag": "🇸🇬",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 1074
-    },
-    {
-      "uri": "vless://07d78cd3-611b-45d9-a6fe-f167f4376940@77.92.157.140:443?security=reality&encryption=none&pbk=0yW5mXPaqjGM3mB9MXvGiR-reByjKFFFzuDrr6zb4Ck&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=wwwqa.microsoft.com&sid=69b5e8164bb0a4#%F0%9F%87%B9%F0%9F%87%B7%20%D0%A2%D1%83%D1%80%D1%86%D0%B8%D1%8F%20%232%20%5BReality%5D",
-      "host": "77.92.157.140",
-      "port": 443,
-      "sni": "wwwqa.microsoft.com",
+      "sni": "www.samsung.com",
       "security": "reality",
       "protocol": "vless",
       "name": "Турция #2",
@@ -2277,51 +271,244 @@
       "ai": [
         "chatgpt"
       ],
-      "ping": 1334
+      "ping": 1454
     },
     {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.83.113.73:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2340%20%5BReality%5D",
-      "host": "38.83.113.73",
-      "port": 52014,
-      "sni": "cloudflare.com",
+      "uri": "vless://81cd8b38-b317-486b-a69c-2f826a37554e@195.123.221.36:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=VipZwLaadvfQx9wOY2H7YdTInaxy51QW56Bmfe2KQ24&security=reality&sid=946d06b6b1377d54&sni=gateway.icloud.com&type=tcp#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%233%20%5BReality%5D",
+      "host": "195.123.221.36",
+      "port": 443,
+      "sni": "gateway.icloud.com",
       "security": "reality",
       "protocol": "vless",
-      "name": "США #40",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
+      "name": "Нидерланды #3",
+      "country": "Нидерланды",
+      "country_code": "NL",
+      "flag": "🇳🇱",
       "whitelist": true,
       "ai": [
         "chatgpt",
         "gemini"
       ],
-      "ping": 1437
+      "ping": 1455
     },
     {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@167.17.64.176:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20%237%20%5BReality%5D",
-      "host": "167.17.64.176",
-      "port": 52014,
-      "sni": "cloudflare.com",
+      "uri": "vless://c26ad11c-958d-427c-a027-89fbe073e84c@sawyers-debrief.sports-streams.org:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headertype=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com#%F0%9F%87%B9%F0%9F%87%B7%20%D0%A2%D1%83%D1%80%D1%86%D0%B8%D1%8F%20%233%20%5BReality%5D",
+      "host": "sawyers-debrief.sports-streams.org",
+      "port": 443,
+      "sni": "play.google.com",
       "security": "reality",
       "protocol": "vless",
-      "name": "Франция #7",
+      "name": "Турция #3",
+      "country": "Турция",
+      "country_code": "TR",
+      "flag": "🇹🇷",
+      "whitelist": true,
+      "ai": [
+        "chatgpt"
+      ],
+      "ping": 1498
+    },
+    {
+      "uri": "vless://b7468085-a8cf-4ec2-86f2-5f4921748c2f@87.120.106.235:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headertype=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com#%F0%9F%87%B9%F0%9F%87%B7%20%D0%A2%D1%83%D1%80%D1%86%D0%B8%D1%8F%20%234%20%5BReality%5D",
+      "host": "87.120.106.235",
+      "port": 443,
+      "sni": "play.google.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Турция #4",
+      "country": "Турция",
+      "country_code": "TR",
+      "flag": "🇹🇷",
+      "whitelist": true,
+      "ai": [
+        "chatgpt"
+      ],
+      "ping": 1665
+    },
+    {
+      "uri": "vless://86a34033-54ba-43d7-9a8a-ca464b3c3d3e@85.202.207.194:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.google.com&fp=chrome&pbk=jSjImoxikOHxfrvf3MCvB-zo8zLyK_TXhe_vN4nmVQw&sid=d15e50e9d81320bd&type=tcp&headertype=none#%F0%9F%87%AB%F0%9F%87%B7%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20%233%20%5BReality%5D",
+      "host": "85.202.207.194",
+      "port": 443,
+      "sni": "www.google.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Франция #3",
       "country": "Франция",
       "country_code": "FR",
       "flag": "🇫🇷",
       "whitelist": true,
       "ai": [
-        "chatgpt"
+        "chatgpt",
+        "gemini"
       ],
-      "ping": 1481
+      "ping": 2089
     },
     {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.208.186.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%2317%20%5BReality%5D",
-      "host": "178.208.186.7",
-      "port": 52014,
-      "sni": "cloudflare.com",
+      "uri": "vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@144.31.203.145:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=MAcch2LXcj3xo0ZZQIBvxS4GptpZ9ipzFNNn2BUa6mg&security=reality&sid=a54ec85c94547b17&sni=nemicro543.aidating.am&type=tcp#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%234%20%5BReality%5D",
+      "host": "144.31.203.145",
+      "port": 443,
+      "sni": "nemicro543.aidating.am",
       "security": "reality",
       "protocol": "vless",
-      "name": "ФРГ #17",
+      "name": "Нидерланды #4",
+      "country": "Нидерланды",
+      "country_code": "NL",
+      "flag": "🇳🇱",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 607
+    },
+    {
+      "uri": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.70.232:443?security=reality&encryption=none&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&headertype=none&type=tcp&sni=5d0319t.nl7.h1clayd.click&sid=361d0dd59c70516f&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%235%20%5BReality%5D",
+      "host": "79.182.70.232",
+      "port": 443,
+      "sni": "5d0319t.nl7.h1clayd.click",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Нидерланды #5",
+      "country": "Нидерланды",
+      "country_code": "NL",
+      "flag": "🇳🇱",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 620
+    },
+    {
+      "uri": "vless://04812b68-47ad-48ee-b96d-ab9127679634@147.45.61.144:443?security=reality&encryption=none&pbk=tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs&host=/%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headertype=none&type=tcp&flow=xtls-rprx-vision&sni=s2.frenchymyrsep.click&sid=b725584749527b07&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%236%20%5BReality%5D",
+      "host": "147.45.61.144",
+      "port": 443,
+      "sni": "s2.frenchymyrsep.click",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Нидерланды #6",
+      "country": "Нидерланды",
+      "country_code": "NL",
+      "flag": "🇳🇱",
+      "whitelist": true,
+      "ai": [
+        "chatgpt"
+      ],
+      "ping": 621
+    },
+    {
+      "uri": "vless://04bceda2-98aa-4de4-bdf5-868773e552bb@166.0.132.251:443?security=reality&encryption=none&pbk=ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit60.eclipsecore.is&sid=4d5f27a11c2c1247#%F0%9F%87%AB%F0%9F%87%B7%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20%234%20%5BReality%5D",
+      "host": "166.0.132.251",
+      "port": 443,
+      "sni": "cdn.external.exit60.eclipsecore.is",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Франция #4",
+      "country": "Франция",
+      "country_code": "FR",
+      "flag": "🇫🇷",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 622
+    },
+    {
+      "uri": "vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@77.239.109.24:443?security=reality&encryption=none&pbk=HSJUGn3x8tOGS-8PsKu8xgmakV988XKhDGXolBmbj1M&headertype=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nehor730.gangtype.com&sid=858614add772c0d8#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%237%20%5BReality%5D",
+      "host": "77.239.109.24",
+      "port": 443,
+      "sni": "nehor730.gangtype.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Нидерланды #7",
+      "country": "Нидерланды",
+      "country_code": "NL",
+      "flag": "🇳🇱",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 634
+    },
+    {
+      "uri": "vless://04bceda2-98aa-4de4-bdf5-868773e552bb@91.92.155.128:443?security=reality&encryption=none&pbk=yTEiEJGOb-Bq3rrT22utICzGBGM1DTe9uxjGqJYrAF8&headertype=none&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit69.eclipsecore.is&sid=dbbdce4571ac9856#%F0%9F%87%A8%F0%9F%87%AD%20%D0%A8%D0%B2%D0%B5%D0%B9%D1%86%D0%B0%D1%80%D0%B8%D1%8F%20%231%20%5BReality%5D",
+      "host": "91.92.155.128",
+      "port": 443,
+      "sni": "cdn.external.exit69.eclipsecore.is",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Швейцария #1",
+      "country": "Швейцария",
+      "country_code": "CH",
+      "flag": "🇨🇭",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 635
+    },
+    {
+      "uri": "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@92.118.206.218:8443?flow=xtls-rprx-vision&type=tcp&headertype=none&security=reality&fp=chrome&sni=dur.sky-vault.top&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af&encryption=none#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%233%20%5BReality%5D",
+      "host": "92.118.206.218",
+      "port": 8443,
+      "sni": "dur.sky-vault.top",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Германия #3",
+      "country": "Германия",
+      "country_code": "DE",
+      "flag": "🇩🇪",
+      "whitelist": true,
+      "ai": [],
+      "ping": 643
+    },
+    {
+      "uri": "vless://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.105.32:8443?security=reality&encryption=none&pbk=nalACuCZjV1sZx7QOH6yAIDio8mFI0FgVKYQvQHBKS4&headertype=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=docs.blog-forme.ru&sid=fb3a5f2d4ca346ed#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%238%20%5BReality%5D",
+      "host": "146.103.105.32",
+      "port": 8443,
+      "sni": "docs.blog-forme.ru",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Нидерланды #8",
+      "country": "Нидерланды",
+      "country_code": "NL",
+      "flag": "🇳🇱",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 644
+    },
+    {
+      "uri": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.51:443?encryption=none&fp=chrome&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&security=reality&sid=361d0dd59c70516f&sni=5d0319t.nl7.h1clayd.click&type=tcp#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%239%20%5BReality%5D",
+      "host": "164.37.224.51",
+      "port": 443,
+      "sni": "5d0319t.nl7.h1clayd.click",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Нидерланды #9",
+      "country": "Нидерланды",
+      "country_code": "NL",
+      "flag": "🇳🇱",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 671
+    },
+    {
+      "uri": "vless://df51af29-7422-4aa7-84ce-6b3a02f06572@78.47.57.251:443?security=reality&encryption=none&pbk=XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE&headertype=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.asus.com&sid=a7eaa85e1caf87f3#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%237%20%5BReality%5D",
+      "host": "78.47.57.251",
+      "port": 443,
+      "sni": "www.asus.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "ФРГ #7",
       "country": "ФРГ",
       "country_code": "DE",
       "flag": "🇩🇪",
@@ -2330,117 +517,475 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 1485
+      "ping": 674
     },
     {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@167.17.64.42:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20%238%20%5BReality%5D",
-      "host": "167.17.64.42",
-      "port": 52014,
-      "sni": "cloudflare.com",
+      "uri": "vless://04bceda2-98aa-4de4-bdf5-868773e552bb@138.124.210.73:443?security=reality&encryption=none&pbk=7nKRFsR28FK7lR96GZAZGFm5rxjV3q7TPHveo2UbjGA&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit68.eclipsecore.is&sid=e8bc02c22ef256ee#%F0%9F%87%A6%F0%9F%87%B9%20%D0%90%D0%B2%D1%81%D1%82%D1%80%D0%B8%D1%8F%20%231%20%5BReality%5D",
+      "host": "138.124.210.73",
+      "port": 443,
+      "sni": "cdn.external.exit68.eclipsecore.is",
       "security": "reality",
       "protocol": "vless",
-      "name": "Франция #8",
-      "country": "Франция",
-      "country_code": "FR",
-      "flag": "🇫🇷",
+      "name": "Австрия #1",
+      "country": "Австрия",
+      "country_code": "AT",
+      "flag": "🇦🇹",
       "whitelist": true,
       "ai": [
+        "chatgpt",
         "gemini"
       ],
-      "ping": 1508
+      "ping": 694
     },
     {
-      "uri": "vless://7d4a8e01-a063-4745-a791-e24233a14a5d@sg.075661.xyz:47776?security=reality&encryption=none&pbk=-8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM&host=yahoo.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=d819a4be9016#%F0%9F%87%B8%F0%9F%87%AC%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20%233%20%5BReality%5D",
-      "host": "sg.075661.xyz",
-      "port": 47776,
-      "sni": "yahoo.com",
+      "uri": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.10:443?encryption=none&fp=chrome&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&security=reality&servicename=5b79e8a94241&sid=50a749f0eccb628c&sni=15b171g.nl7.h1clayd.click&type=grpc#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%2310%20%5BReality%5D",
+      "host": "13.141.36.10",
+      "port": 443,
+      "sni": "15b171g.nl7.h1clayd.click",
       "security": "reality",
       "protocol": "vless",
-      "name": "Сингапур #3",
-      "country": "Сингапур",
-      "country_code": "SG",
-      "flag": "🇸🇬",
+      "name": "Нидерланды #10",
+      "country": "Нидерланды",
+      "country_code": "NL",
+      "flag": "🇳🇱",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 787
+    },
+    {
+      "uri": "vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8443?mode=gun&security=reality&encryption=none&pbk=M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY&type=grpc&sni=ch3.skskks.top&sid=81628ceb&fp=chrome#%F0%9F%87%A8%F0%9F%87%AD%20%D0%A8%D0%B2%D0%B5%D0%B9%D1%86%D0%B0%D1%80%D0%B8%D1%8F%20%232%20%5BReality%5D",
+      "host": "185.103.164.69",
+      "port": 8443,
+      "sni": "ch3.skskks.top",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Швейцария #2",
+      "country": "Швейцария",
+      "country_code": "CH",
+      "flag": "🇨🇭",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 839
+    },
+    {
+      "uri": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.51:443?encryption=none&fp=chrome&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&security=reality&servicename=5b79e8a94241&sid=50a749f0eccb628c&sni=15b171g.nl7.h1clayd.click&type=grpc#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%2311%20%5BReality%5D",
+      "host": "164.37.224.51",
+      "port": 443,
+      "sni": "15b171g.nl7.h1clayd.click",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Нидерланды #11",
+      "country": "Нидерланды",
+      "country_code": "NL",
+      "flag": "🇳🇱",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 843
+    },
+    {
+      "uri": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.39.135:443?mode=gun&security=reality&encryption=none&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&type=grpc&servicename=5b79e8a94241&sni=15b171g.nl7.h1clayd.click&sid=50a749f0eccb628c&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%2312%20%5BReality%5D",
+      "host": "79.182.39.135",
+      "port": 443,
+      "sni": "15b171g.nl7.h1clayd.click",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Нидерланды #12",
+      "country": "Нидерланды",
+      "country_code": "NL",
+      "flag": "🇳🇱",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 847
+    },
+    {
+      "uri": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.232:443?security=reality&encryption=none&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&fp=chrome&type=grpc&servicename=5b79e8a94241&sni=15b171g.nl7.h1clayd.click&sid=50a749f0eccb628c#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%2313%20%5BReality%5D",
+      "host": "195.206.235.232",
+      "port": 443,
+      "sni": "15b171g.nl7.h1clayd.click",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Нидерланды #13",
+      "country": "Нидерланды",
+      "country_code": "NL",
+      "flag": "🇳🇱",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 859
+    },
+    {
+      "uri": "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&security=reality&sid=3cbc3d737fb9c4af&sni=durov.sky-vault.top&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%238%20%5BReality%5D",
+      "host": "83.243.86.209",
+      "port": 8443,
+      "sni": "durov.sky-vault.top",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "ФРГ #8",
+      "country": "ФРГ",
+      "country_code": "DE",
+      "flag": "🇩🇪",
       "whitelist": true,
       "ai": [],
-      "ping": 1524
+      "ping": 898
     },
     {
-      "uri": "vless://64f59576-d568-4ef5-a041-83aad7f48f99@31.76.19.245:24445?mode=auto&path=/20bc1d07aa38&security=reality&encryption=none&pbk=RNizoSeyTZa_4I0s2AxO651rITsFVK9BoAA9fvOorXA&type=xhttp&sni=www.microsoft.com&sid=5643afdd2793a08c#%F0%9F%87%AB%F0%9F%87%AE%20%D0%A4%D0%B8%D0%BD%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8%D1%8F%20%233%20%5BReality%5D",
-      "host": "31.76.19.245",
-      "port": 24445,
-      "sni": "www.microsoft.com",
+      "uri": "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.217:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headertype=none&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%239%20%5BReality%5D",
+      "host": "83.243.86.217",
+      "port": 8443,
+      "sni": "durov.sky-vault.top",
       "security": "reality",
       "protocol": "vless",
-      "name": "Финляндия #3",
-      "country": "Финляндия",
-      "country_code": "FI",
-      "flag": "🇫🇮",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 1615
-    },
-    {
-      "uri": "vless://d7d724b5-17ce-4f3c-877d-dfbf0f07afa1@150.251.113.34:443?security=reality&encryption=none&pbk=8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=150a627d15154cf2#%F0%9F%87%B5%F0%9F%87%B1%20%D0%9F%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%20%233%20%5BReality%5D",
-      "host": "150.251.113.34",
-      "port": 443,
-      "sni": "www.cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Польша #3",
-      "country": "Польша",
-      "country_code": "PL",
-      "flag": "🇵🇱",
+      "name": "ФРГ #9",
+      "country": "ФРГ",
+      "country_code": "DE",
+      "flag": "🇩🇪",
       "whitelist": true,
       "ai": [],
-      "ping": 1633
+      "ping": 916
     },
     {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@217.216.242.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2341%20%5BReality%5D",
-      "host": "217.216.242.7",
-      "port": 52014,
-      "sni": "cloudflare.com",
+      "uri": "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.215:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headertype=none&fp=firefox&spx=/&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%2310%20%5BReality%5D",
+      "host": "83.243.86.215",
+      "port": 8443,
+      "sni": "durov.sky-vault.top",
       "security": "reality",
       "protocol": "vless",
-      "name": "США #41",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
+      "name": "ФРГ #10",
+      "country": "ФРГ",
+      "country_code": "DE",
+      "flag": "🇩🇪",
       "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 1653
+      "ai": [],
+      "ping": 945
     },
     {
-      "uri": "vless://a816c16c-e49c-4504-b57c-8b984ba79c65@203.227.191.97:443?security=reality&encryption=none&pbk=Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w&host=www.apple.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=48a23b8e56c6a285#%F0%9F%87%B0%F0%9F%87%B7%20%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%20%D0%9A%D0%BE%D1%80%D0%B5%D1%8F%20%231%20%5BReality%5D",
-      "host": "203.227.191.97",
+      "uri": "vless://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@135.126.12.213:443?security=reality&encryption=none&pbk=CeFYjQBVOcTpdQDQJagTY55Vdei_XP0BqSNvmXo6RlE&headertype=none&type=tcp&flow=xtls-rprx-vision&sni=ogbudcl.physics.rest&sid=bbfacb80d49c72ba&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%2314%20%5BReality%5D",
+      "host": "135.126.12.213",
       "port": 443,
-      "sni": "www.apple.com",
+      "sni": "ogbudcl.physics.rest",
       "security": "reality",
       "protocol": "vless",
-      "name": "Республика Корея #1",
-      "country": "Республика Корея",
-      "country_code": "KR",
-      "flag": "🇰🇷",
+      "name": "Нидерланды #14",
+      "country": "Нидерланды",
+      "country_code": "NL",
+      "flag": "🇳🇱",
       "whitelist": true,
       "ai": [
         "chatgpt",
         "gemini"
       ],
-      "ping": 1906
+      "ping": 946
     },
     {
-      "uri": "vless://cebc5f19-18d9-48e6-9029-fb4b04caf393@45.38.143.210:30584?security=reality&encryption=none&pbk=2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y&headerType=none&type=tcp&sni=m.vk.com&sid=67ece882d65d0f1a#%F0%9F%87%AB%F0%9F%87%AE%20%D0%A4%D0%B8%D0%BD%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8%D1%8F%20%234%20%5BReality%5D",
+      "uri": "vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@153.56.229.45:443?security=reality&encryption=none&pbk=a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY&headertype=none&type=tcp&sni=db66aft.ch1.h1clayd.click&sid=8e80a263986b5eac&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%2311%20%5BReality%5D",
+      "host": "153.56.229.45",
+      "port": 443,
+      "sni": "db66aft.ch1.h1clayd.click",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "ФРГ #11",
+      "country": "ФРГ",
+      "country_code": "DE",
+      "flag": "🇩🇪",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 976
+    },
+    {
+      "uri": "vless://41ec94ff-d613-43e7-8dbd-ecafa037e74a@5.104.74.56:8443?security=reality&encryption=none&pbk=puUw2FjD9eKsQ03-2VUlZFVIfUHMdyC3DJfY-F9GqUk&headertype=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=forum-nl3-p1.ovchinkasp.ru&sid=6ae2164ee00388c7#%F0%9F%87%AC%F0%9F%87%A7%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B1%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F%20%231%20%5BReality%5D",
+      "host": "5.104.74.56",
+      "port": 8443,
+      "sni": "forum-nl3-p1.ovchinkasp.ru",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Великобритания #1",
+      "country": "Великобритания",
+      "country_code": "GB",
+      "flag": "🇬🇧",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 978
+    },
+    {
+      "uri": "vless://c4512a04-c2db-4996-bcb5-9fab168c348a@48.102.141.39:443?flow=xtls-rprx-vision&fp=chrome&pbk=sh1Y8SZ3DlOjWzho6BarJ8xTfBeSTSZnyrlYdl6APFk&security=reality&sid=3f0f2f4e&sni=hhhhh.apruxdomain.lol&type=tcp&encryption=none#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%234%20%5BReality%5D",
+      "host": "48.102.141.39",
+      "port": 443,
+      "sni": "hhhhh.apruxdomain.lol",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Германия #4",
+      "country": "Германия",
+      "country_code": "DE",
+      "flag": "🇩🇪",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 1034
+    },
+    {
+      "uri": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.74:443?security=reality&encryption=none&pbk=kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI&headertype=none&fp=chrome&type=tcp&sni=f0d7aft.nl13.h1clayd.click&sid=8956c57cb4c4f8d2#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%2315%20%5BReality%5D",
+      "host": "195.206.235.74",
+      "port": 443,
+      "sni": "f0d7aft.nl13.h1clayd.click",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Нидерланды #15",
+      "country": "Нидерланды",
+      "country_code": "NL",
+      "flag": "🇳🇱",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 1044
+    },
+    {
+      "uri": "vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@91.238.123.35:443?security=reality&encryption=none&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&headertype=none&fp=chrome&type=tcp&sni=8d3887t.nl25.h1clayd.shop&sid=3c32e1d148f1b29c#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%2312%20%5BReality%5D",
+      "host": "91.238.123.35",
+      "port": 443,
+      "sni": "8d3887t.nl25.h1clayd.shop",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "ФРГ #12",
+      "country": "ФРГ",
+      "country_code": "DE",
+      "flag": "🇩🇪",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 1167
+    },
+    {
+      "uri": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@193.148.253.75:443?security=reality&encryption=none&pbk=kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI&headertype=none&type=tcp&sni=f0d7aft.nl13.h1clayd.click&sid=8956c57cb4c4f8d2&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%235%20%5BReality%5D",
+      "host": "193.148.253.75",
+      "port": 443,
+      "sni": "f0d7aft.nl13.h1clayd.click",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Германия #5",
+      "country": "Германия",
+      "country_code": "DE",
+      "flag": "🇩🇪",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 1376
+    },
+    {
+      "uri": "vless://08c66d85-3958-48f7-9292-b09585e21774@155.94.135.176:443?security=reality&encryption=none&pbk=tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4&type=tcp&flow=xtls-rprx-vision&sni=www.blokker.nl&sid=99b8d353e73e0b27&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%2316%20%5BReality%5D",
+      "host": "155.94.135.176",
+      "port": 443,
+      "sni": "www.blokker.nl",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Нидерланды #16",
+      "country": "Нидерланды",
+      "country_code": "NL",
+      "flag": "🇳🇱",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 1774
+    },
+    {
+      "uri": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.51:443?mode=auto&path=/d20896a4ce30&security=reality&encryption=none&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&host=164.37.224.51&type=xhttp&sni=e60833x.nl7.h1clayd.click&sid=2d2598d60447a967&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%2317%20%5BReality%5D",
+      "host": "164.37.224.51",
+      "port": 443,
+      "sni": "e60833x.nl7.h1clayd.click",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Нидерланды #17",
+      "country": "Нидерланды",
+      "country_code": "NL",
+      "flag": "🇳🇱",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 1824
+    },
+    {
+      "uri": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.243:443?encryption=none&fp=chrome&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&servicename=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&type=grpc#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%2318%20%5BReality%5D",
+      "host": "13.141.37.243",
+      "port": 443,
+      "sni": "717252g.nl8.h1clayd.click",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Нидерланды #18",
+      "country": "Нидерланды",
+      "country_code": "NL",
+      "flag": "🇳🇱",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 3011
+    },
+    {
+      "uri": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.246:443?mode=auto&path=/0616f2d729aa&security=reality&encryption=none&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&host=fc82dfx.nl8.h1clayd.click&type=xhttp&sni=fc82dfx.nl8.h1clayd.click&sid=7b2b1a14a6e0630d&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%2319%20%5BReality%5D",
+      "host": "164.37.224.246",
+      "port": 443,
+      "sni": "fc82dfx.nl8.h1clayd.click",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Нидерланды #19",
+      "country": "Нидерланды",
+      "country_code": "NL",
+      "flag": "🇳🇱",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 3174
+    },
+    {
+      "uri": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.246:443?security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&fp=chrome&type=grpc&servicename=204adda7e3da&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%2320%20%5BReality%5D",
+      "host": "164.37.224.246",
+      "port": 443,
+      "sni": "717252g.nl8.h1clayd.click",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Нидерланды #20",
+      "country": "Нидерланды",
+      "country_code": "NL",
+      "flag": "🇳🇱",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 3874
+    },
+    {
+      "uri": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@9.247.54.228:443?mode=gun&security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&type=grpc&servicename=204adda7e3da&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%2321%20%5BReality%5D",
+      "host": "9.247.54.228",
+      "port": 443,
+      "sni": "717252g.nl8.h1clayd.click",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Нидерланды #21",
+      "country": "Нидерланды",
+      "country_code": "NL",
+      "flag": "🇳🇱",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 4139
+    },
+    {
+      "uri": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@45.86.158.235:443?mode=gun&security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&type=grpc&servicename=204adda7e3da&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%2313%20%5BReality%5D",
+      "host": "45.86.158.235",
+      "port": 443,
+      "sni": "717252g.nl8.h1clayd.click",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "ФРГ #13",
+      "country": "ФРГ",
+      "country_code": "DE",
+      "flag": "🇩🇪",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 4222
+    },
+    {
+      "uri": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.139:443?security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&type=grpc&servicename=204adda7e3da&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%2322%20%5BReality%5D",
+      "host": "195.206.235.139",
+      "port": 443,
+      "sni": "717252g.nl8.h1clayd.click",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Нидерланды #22",
+      "country": "Нидерланды",
+      "country_code": "NL",
+      "flag": "🇳🇱",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 4443
+    },
+    {
+      "uri": "vless://32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac@37.143.131.86:2376?type=tcp&security=reality&sni=a0.awsstatic.com&fp=chrome&pbk=ZozQd5Nlt_cF-xYZgUmGeYR4c-NpwK4eWTjh8lNpVWs&sid=8d71dabb94f88b30&flow=xtls-rprx-vision&encryption=none#%F0%9F%87%A8%F0%9F%87%AD%20%D0%A8%D0%B2%D0%B5%D0%B9%D1%86%D0%B0%D1%80%D0%B8%D1%8F%20%233%20%5BReality%5D",
+      "host": "37.143.131.86",
+      "port": 2376,
+      "sni": "a0.awsstatic.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Швейцария #3",
+      "country": "Швейцария",
+      "country_code": "CH",
+      "flag": "🇨🇭",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 742
+    },
+    {
+      "uri": "vless://7f63117a-68e3-4b99-b027-b22d8dc06324@144.31.172.189:2053?security=reality&encryption=none&pbk=hT_ZPTzdPkeJtPJydFDiU8eJzoZR1whDs58lfm5o2Ak&headertype=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=max.ru&sid=ee4da0fb730a7652#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%2323%20%5BReality%5D",
+      "host": "144.31.172.189",
+      "port": 2053,
+      "sni": "max.ru",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Нидерланды #23",
+      "country": "Нидерланды",
+      "country_code": "NL",
+      "flag": "🇳🇱",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 754
+    },
+    {
+      "uri": "vless://cebc5f19-18d9-48e6-9029-fb4b04caf393@45.38.143.210:30584?security=reality&encryption=none&pbk=2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y&headertype=none&type=tcp&sni=m.vk.com&sid=67ece882d65d0f1a&fp=chrome#%F0%9F%87%AB%F0%9F%87%AE%20%D0%A4%D0%B8%D0%BD%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8%D1%8F%20%231%20%5BReality%5D",
       "host": "45.38.143.210",
       "port": 30584,
       "sni": "m.vk.com",
       "security": "reality",
       "protocol": "vless",
-      "name": "Финляндия #4",
+      "name": "Финляндия #1",
       "country": "Финляндия",
       "country_code": "FI",
       "flag": "🇫🇮",
@@ -2449,28 +994,10 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 2003
+      "ping": 1319
     },
     {
-      "uri": "vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&sid=e148f71a25c7f167&type=tcp&headerType=none&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI#%F0%9F%87%B8%F0%9F%87%AC%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20%234%20%5BReality%5D",
-      "host": "66.90.116.78",
-      "port": 443,
-      "sni": "www.apple.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Сингапур #4",
-      "country": "Сингапур",
-      "country_code": "SG",
-      "flag": "🇸🇬",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 2062
-    },
-    {
-      "uri": "vless://86fc90d5-67de-46cb-b1b9-c98067c80df9@91.132.190.191:443?flow=xtls-rprx-vision&security=reality&sni=www.wildberries.ru&fp=firefox&pbk=vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs&sid=793396d68d218397#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%5BReality%5D",
+      "uri": "vless://86fc90d5-67de-46cb-b1b9-c98067c80df9@91.132.190.191:443?flow=xtls-rprx-vision&security=reality&sni=www.wildberries.ru&fp=firefox&pbk=vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs&sid=793396d68d218397&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%5BReality%5D",
       "host": "91.132.190.191",
       "port": 443,
       "sni": "www.wildberries.ru",
@@ -2485,120 +1012,336 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 2158
+      "ping": 4128
     },
     {
-      "uri": "vless://35cbae61-ee10-4cb9-abb8-4950b35e9851@156.226.168.221:35193?security=reality&flow=xtls-rprx-vision&sni=www.apple.com&type=tcp&fp=chrome&pbk=d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE&sid=e8daed2d#%F0%9F%87%AD%F0%9F%87%B0%20%D0%93%D0%BE%D0%BD%D0%BA%D0%BE%D0%BD%D0%B3%2C%20%D0%9E%D1%81%D0%BE%D0%B1%D1%8B%D0%B9%20%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9%20%D0%A0%D0%B0%D0%B9%D0%BE%D0%BD%20%D0%9A%D0%B8%D1%82%D0%B0%D1%8F%20%233%20%5BReality%5D",
-      "host": "156.226.168.221",
-      "port": 35193,
+      "uri": "vless://235235d8-698d-4d1e-8174-f81d8ec0991d@157.22.192.233:443?security=reality&flow=xtls-rprx-vision&pbk=H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI&sid=843f1527bf032568&fp=chrome&sni=www.wildberries.ru&type=tcp&headertype=none&path=/&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232%20%5BReality%5D",
+      "host": "157.22.192.233",
+      "port": 443,
+      "sni": "www.wildberries.ru",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Россия #2",
+      "country": "Россия",
+      "country_code": "RU",
+      "flag": "🇷🇺",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 5119
+    },
+    {
+      "uri": "vless://8b17beac-b143-447d-aa68-14cbb121a602@8.217.1.203:8443?flow=xtls-rprx-vision&fp=random&host=www.apple.com&pbk=74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38&security=reality&sid=0bf55f64&sni=www.apple.com&type=tcp&encryption=none#%F0%9F%87%AD%F0%9F%87%B0%20%D0%93%D0%BE%D0%BD%D0%BA%D0%BE%D0%BD%D0%B3%2C%20%D0%9E%D1%81%D0%BE%D0%B1%D1%8B%D0%B9%20%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9%20%D0%A0%D0%B0%D0%B9%D0%BE%D0%BD%20%D0%9A%D0%B8%D1%82%D0%B0%D1%8F%20%231%20%5BReality%5D",
+      "host": "8.217.1.203",
+      "port": 8443,
       "sni": "www.apple.com",
       "security": "reality",
       "protocol": "vless",
-      "name": "Гонконг, Особый Административный Район Китая #3",
+      "name": "Гонконг, Особый Административный Район Китая #1",
       "country": "Гонконг, Особый Административный Район Китая",
       "country_code": "HK",
       "flag": "🇭🇰",
       "whitelist": true,
       "ai": [
-        "gemini"
+        "gemini",
+        "claude"
       ],
-      "ping": 2234
+      "ping": 2905
     },
     {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.99.190.240:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%AC%F0%9F%87%A7%20%D0%A1%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5%20%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%BE%20%234%20%5BReality%5D",
-      "host": "172.99.190.240",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Соединенное Королевство #4",
-      "country": "Соединенное Королевство",
-      "country_code": "GB",
-      "flag": "🇬🇧",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 2556
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.109.228.128:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%AB%F0%9F%87%B7%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20%239%20%5BReality%5D",
-      "host": "38.109.228.128",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Франция #9",
-      "country": "Франция",
-      "country_code": "FR",
-      "flag": "🇫🇷",
-      "whitelist": true,
-      "ai": [
-        "gemini"
-      ],
-      "ping": 2712
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@leviko-tj8457.shopingggg.ir:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%B9%F0%9F%87%AF%20%D0%A2%D0%B0%D0%B4%D0%B6%D0%B8%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD%20%233%20%5BReality%5D",
-      "host": "leviko-tj8457.shopingggg.ir",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "Таджикистан #3",
-      "country": "Таджикистан",
-      "country_code": "TJ",
-      "flag": "🇹🇯",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 2838
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@193.151.161.16:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2342%20%5BReality%5D",
-      "host": "193.151.161.16",
-      "port": 52014,
-      "sni": "cloudflare.com",
-      "security": "reality",
-      "protocol": "vless",
-      "name": "США #42",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "gemini"
-      ],
-      "ping": 2995
-    },
-    {
-      "uri": "vless://18805ff3-b420-45de-af18-93be14024ae8@47.251.25.74:443?security=reality&encryption=none&pbk=H56cOJhw0xw76lDEpt7IuJJmVGemK6_CK34KtHwDMX8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.amazon.com#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2343%20%5BReality%5D",
-      "host": "47.251.25.74",
+      "uri": "vless://378fe1ae-f8a3-4047-81fe-75df2225c707@31.76.65.68:443?encryption=none&type=xhttp&security=reality&path=/7e6832bf8692178f8ac368a3&host=us1.larp.k.vu&mode=auto&sni=us1.larp.k.vu&fp=chrome&pbk=NHDnXXU9GZBYte7kjOQ5xxEUOHpWcKv2BDkhR9EDFws&sid=3d42f7a26fea77de#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%233%20%5BReality%5D",
+      "host": "31.76.65.68",
       "port": 443,
-      "sni": "www.amazon.com",
+      "sni": "us1.larp.k.vu",
       "security": "reality",
       "protocol": "vless",
-      "name": "США #43",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
+      "name": "Россия #3",
+      "country": "Россия",
+      "country_code": "RU",
+      "flag": "🇷🇺",
+      "whitelist": true,
+      "ai": [
+        "gemini",
+        "claude"
+      ],
+      "ping": 854
+    },
+    {
+      "uri": "vless://55bd4521-3f45-4749-9855-6f37d0140984@19636dx.pl6.hopnode.icu:443?type=xhttp&security=reality&fp=chrome&pbk=ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM&sid=466cbc3ae8aac71c&sni=19636dx.pl6.hopnode.icu&path=/b8781628721c&mode=auto&encryption=none#%F0%9F%87%AE%F0%9F%87%B9%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%231%20%5BReality%5D",
+      "host": "19636dx.pl6.hopnode.icu",
+      "port": 443,
+      "sni": "19636dx.pl6.hopnode.icu",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Италия #1",
+      "country": "Италия",
+      "country_code": "IT",
+      "flag": "🇮🇹",
       "whitelist": true,
       "ai": [
         "chatgpt"
       ],
-      "ping": 3191
+      "ping": 942
     },
     {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.91.107.9:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2344%20%5BReality%5D",
-      "host": "38.91.107.9",
-      "port": 52014,
-      "sni": "cloudflare.com",
+      "uri": "vless://cd4d6821-8096-4f63-b853-9e587d72dadc@c53d64t.fi17.mirabelt.icu:443?type=tcp&security=reality&sni=c53d64t.fi17.mirabelt.icu&fp=firefox&pbk=LuOw6zy9Q-yubP35IyR8hYLemzdOJja0GyNJ7BnrchY&sid=af4f3fb56565d3cd&spx=/&encryption=none#%F0%9F%87%AE%F0%9F%87%B9%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%232%20%5BReality%5D",
+      "host": "c53d64t.fi17.mirabelt.icu",
+      "port": 443,
+      "sni": "c53d64t.fi17.mirabelt.icu",
       "security": "reality",
       "protocol": "vless",
-      "name": "США #44",
+      "name": "Италия #2",
+      "country": "Италия",
+      "country_code": "IT",
+      "flag": "🇮🇹",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 946
+    },
+    {
+      "uri": "vless://cd4d6821-8096-4f63-b853-9e587d72dadc@0dbe20t.pl9.pellwick.top:443?type=tcp&security=reality&sni=0dbe20t.pl9.pellwick.top&fp=firefox&pbk=NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM&sid=a0b179dd8354b7b2&spx=/&encryption=none#%F0%9F%87%AE%F0%9F%87%B9%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%233%20%5BReality%5D",
+      "host": "0dbe20t.pl9.pellwick.top",
+      "port": 443,
+      "sni": "0dbe20t.pl9.pellwick.top",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Италия #3",
+      "country": "Италия",
+      "country_code": "IT",
+      "flag": "🇮🇹",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 957
+    },
+    {
+      "uri": "vless://d96d4e3a-a2ff-4f63-979e-632b79d16fcb@157.22.192.234:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.lamoda.ru&pbk=0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg&sid=14b06766e0c1d3b2&fp=firefox&type=tcp#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%234%20%5BReality%5D",
+      "host": "157.22.192.234",
+      "port": 443,
+      "sni": "www.lamoda.ru",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Россия #4",
+      "country": "Россия",
+      "country_code": "RU",
+      "flag": "🇷🇺",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 1026
+    },
+    {
+      "uri": "vless://75c597e2-f34e-41b0-acf9-5b6bc05f7ec7@45.8.146.172:443?security=reality&flow=xtls-rprx-vision&pbk=RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg&sid=f78bf48629ccc913&fp=firefox&sni=www.logitech.com&type=tcp&headertype=none&host=www.logitech.com&path=/&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%235%20%5BReality%5D",
+      "host": "45.8.146.172",
+      "port": 443,
+      "sni": "www.logitech.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Россия #5",
+      "country": "Россия",
+      "country_code": "RU",
+      "flag": "🇷🇺",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 1146
+    },
+    {
+      "uri": "vless://83c44052-7b61-4b4e-8e23-7f7e27c6ce16@212.109.218.189:443?security=reality&encryption=none&pbk=HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE&headertype=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.lenovo.com&sid=0c203e78519eb899#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%236%20%5BReality%5D",
+      "host": "212.109.218.189",
+      "port": 443,
+      "sni": "www.lenovo.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Россия #6",
+      "country": "Россия",
+      "country_code": "RU",
+      "flag": "🇷🇺",
+      "whitelist": true,
+      "ai": [
+        "gemini"
+      ],
+      "ping": 1556
+    },
+    {
+      "uri": "vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@a5f590g.nl15.hopnode.icu:443?type=grpc&security=reality&fp=firefox&pbk=i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ&sid=fc8e5fe34703dbb7&sni=a5f590g.nl15.hopnode.icu&servicename=929bd1552ca3&spx=/&encryption=none#%F0%9F%87%AE%F0%9F%87%B9%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%234%20%5BReality%5D",
+      "host": "a5f590g.nl15.hopnode.icu",
+      "port": 443,
+      "sni": "a5f590g.nl15.hopnode.icu",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Италия #4",
+      "country": "Италия",
+      "country_code": "IT",
+      "flag": "🇮🇹",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 1878
+    },
+    {
+      "uri": "vless://ea773469-7fe9-42fb-9373-a4587bcd29ed@45.8.147.155:443?flow=xtls-rprx-vision&security=reality&sni=www.asus.com&fp=chrome&pbk=jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA&sid=66b0cc1f14a27ff9&encryption=none&type=tcp#%F0%9F%87%A7%F0%9F%87%A6%20%D0%91%D0%BE%D1%81%D0%BD%D0%B8%D1%8F%20%D0%B8%20%D0%93%D0%B5%D1%80%D1%86%D0%B5%D0%B3%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0%20%231%20%5BReality%5D",
+      "host": "45.8.147.155",
+      "port": 443,
+      "sni": "www.asus.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Босния и Герцеговина #1",
+      "country": "Босния и Герцеговина",
+      "country_code": "BA",
+      "flag": "🇧🇦",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 2023
+    },
+    {
+      "uri": "vless://e4cadc49-d18e-4fb7-847f-700d79faf27e@fc62ddx.de12.velloran.shop:443?type=xhttp&security=reality&encryption=none&sni=fc62ddx.de12.velloran.shop&fp=firefox&pbk=0UEv3EOAbcebOqaU8WbKxxmzrhHnjCNojO6_lWkCjDs&sid=88f08b994e530577&path=/63e074a690bf#%F0%9F%87%AE%F0%9F%87%B9%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%235%20%5BReality%5D",
+      "host": "fc62ddx.de12.velloran.shop",
+      "port": 443,
+      "sni": "fc62ddx.de12.velloran.shop",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Италия #5",
+      "country": "Италия",
+      "country_code": "IT",
+      "flag": "🇮🇹",
+      "whitelist": true,
+      "ai": [
+        "chatgpt"
+      ],
+      "ping": 2723
+    },
+    {
+      "uri": "vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@ba59b8x.nl9.hopnode.icu:443?security=reality&sni=ba59b8x.nl9.hopnode.icu&type=xhttp&path=/62dd00a41072&pbk=9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18&sid=316b961d2852d759&fp=chrome&encryption=none#%F0%9F%87%AE%F0%9F%87%B9%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%236%20%5BReality%5D",
+      "host": "ba59b8x.nl9.hopnode.icu",
+      "port": 443,
+      "sni": "ba59b8x.nl9.hopnode.icu",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Италия #6",
+      "country": "Италия",
+      "country_code": "IT",
+      "flag": "🇮🇹",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 3176
+    },
+    {
+      "uri": "vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@ba59b8x.nl15.fenwould.pics:443?encryption=none&security=reality&sni=ba59b8x.nl15.fenwould.pics&pbk=9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18&sid=316b961d2852d759&fp=firefox&type=xhttp&path=/62dd00a41072&host=ba59b8x.nl15.fenwould.pics&mode=auto#%F0%9F%87%AE%F0%9F%87%B9%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%237%20%5BReality%5D",
+      "host": "ba59b8x.nl15.fenwould.pics",
+      "port": 443,
+      "sni": "ba59b8x.nl15.fenwould.pics",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Италия #7",
+      "country": "Италия",
+      "country_code": "IT",
+      "flag": "🇮🇹",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 3590
+    },
+    {
+      "uri": "vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@ba59b8x.nl15.hopnode.icu:443?type=xhttp&security=reality&fp=firefox&pbk=9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18&sid=316b961d2852d759&sni=ba59b8x.nl15.hopnode.icu&path=/62dd00a41072&mode=auto&encryption=none#%F0%9F%87%AE%F0%9F%87%B9%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%238%20%5BReality%5D",
+      "host": "ba59b8x.nl15.hopnode.icu",
+      "port": 443,
+      "sni": "ba59b8x.nl15.hopnode.icu",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Италия #8",
+      "country": "Италия",
+      "country_code": "IT",
+      "flag": "🇮🇹",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 3721
+    },
+    {
+      "uri": "vless://e4cadc49-d18e-4fb7-847f-700d79faf27e@ec51edt.de12.velloran.shop:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=ec51edt.de12.velloran.shop&fp=firefox&pbk=_T0JshWKPS3ZunlofKC64Vi_QkdN5tvq00q_rFhxAXM&sid=ffc29a8801083c28#%F0%9F%87%AE%F0%9F%87%B9%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%239%20%5BReality%5D",
+      "host": "ec51edt.de12.velloran.shop",
+      "port": 443,
+      "sni": "ec51edt.de12.velloran.shop",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Италия #9",
+      "country": "Италия",
+      "country_code": "IT",
+      "flag": "🇮🇹",
+      "whitelist": true,
+      "ai": [
+        "chatgpt"
+      ],
+      "ping": 4008
+    },
+    {
+      "uri": "vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@55661dt.nl15.hopnode.icu:443?type=tcp&security=reality&fp=firefox&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173&sni=55661dt.nl15.hopnode.icu&encryption=none#%F0%9F%87%AE%F0%9F%87%B9%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%2310%20%5BReality%5D",
+      "host": "55661dt.nl15.hopnode.icu",
+      "port": 443,
+      "sni": "55661dt.nl15.hopnode.icu",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Италия #10",
+      "country": "Италия",
+      "country_code": "IT",
+      "flag": "🇮🇹",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 4344
+    },
+    {
+      "uri": "vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@a5f590g.nl15.fenwould.pics:443?type=grpc&security=reality&servicename=929bd1552ca3&sni=a5f590g.nl15.fenwould.pics&fp=firefox&pbk=i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ&sid=fc8e5fe34703dbb7&spx=/&encryption=none#%F0%9F%87%AE%F0%9F%87%B9%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%2311%20%5BReality%5D",
+      "host": "a5f590g.nl15.fenwould.pics",
+      "port": 443,
+      "sni": "a5f590g.nl15.fenwould.pics",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Италия #11",
+      "country": "Италия",
+      "country_code": "IT",
+      "flag": "🇮🇹",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 4351
+    },
+    {
+      "uri": "vless://052ff513-0ecd-42cd-b724-190fb42c67b4@23.238.110.6:443?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=apple.com&fp=chrome&security=reality&pbk=1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs&sid=b53f8b8c#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%231%20%5BReality%5D",
+      "host": "23.238.110.6",
+      "port": 443,
+      "sni": "apple.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "США #1",
       "country": "США",
       "country_code": "US",
       "flag": "🇺🇸",
@@ -2607,52 +1350,124 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 3302
+      "ping": 169
     },
     {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.109.228.21:52014?flow=xtls-rprx-vision&fp=chrome&host=cloudflare.com&path=/&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20%2310%20%5BReality%5D",
-      "host": "38.109.228.21",
-      "port": 52014,
-      "sni": "cloudflare.com",
+      "uri": "vless://5d35fcae-4237-4793-a486-9d10288e2e88@173.249.207.201:443?security=reality&encryption=none&pbk=0W0qZu1-eOksQDK3kM8pcea-UzJNR4hRBY0XkPLNy2E&headertype=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=aws.amazon.com&sid=d1c51c91c8878dc1#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%232%20%5BReality%5D",
+      "host": "173.249.207.201",
+      "port": 443,
+      "sni": "aws.amazon.com",
       "security": "reality",
       "protocol": "vless",
-      "name": "Франция #10",
-      "country": "Франция",
-      "country_code": "FR",
-      "flag": "🇫🇷",
+      "name": "США #2",
+      "country": "США",
+      "country_code": "US",
+      "flag": "🇺🇸",
       "whitelist": true,
       "ai": [
         "chatgpt",
         "gemini"
       ],
-      "ping": 3481
+      "ping": 237
     },
     {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.23.165.52:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%238%20%5BReality%5D",
-      "host": "82.23.165.52",
-      "port": 52014,
-      "sni": "cloudflare.com",
+      "uri": "vless://d2147855-9cea-445e-9e04-16e29f5cdbdb@5.161.16.83:443?security=reality&encryption=none&pbk=LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4&headertype=none&fp=chrome&type=tcp&sni=www.oracle.com&sid=bec997b2f7#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%233%20%5BReality%5D",
+      "host": "5.161.16.83",
+      "port": 443,
+      "sni": "www.oracle.com",
       "security": "reality",
       "protocol": "vless",
-      "name": "Нидерланды #8",
-      "country": "Нидерланды",
-      "country_code": "NL",
-      "flag": "🇳🇱",
+      "name": "США #3",
+      "country": "США",
+      "country_code": "US",
+      "flag": "🇺🇸",
       "whitelist": true,
       "ai": [
         "chatgpt",
         "gemini"
       ],
-      "ping": 3708
+      "ping": 275
     },
     {
-      "uri": "vless://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&encryption=none&pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&headerType=&fp=random&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=0123456789abcdef#%F0%9F%87%B8%F0%9F%87%AC%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20%235%20%5BReality%5D",
-      "host": "43.163.97.118",
-      "port": 8443,
+      "uri": "vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?security=reality&encryption=none&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&host=www.apple.com/%3F&headertype=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=a3a578ab#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%234%20%5BReality%5D",
+      "host": "185.95.231.156",
+      "port": 443,
       "sni": "www.apple.com",
       "security": "reality",
       "protocol": "vless",
-      "name": "Сингапур #5",
+      "name": "США #4",
+      "country": "США",
+      "country_code": "US",
+      "flag": "🇺🇸",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 290
+    },
+    {
+      "uri": "vless://bc912911-ebd1-4df7-85aa-8173ff03637c@82.148.230.250:443?security=reality&encryption=none&pbk=sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg&headertype=none&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=34d522eb873ccc55&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%235%20%5BReality%5D",
+      "host": "82.148.230.250",
+      "port": 443,
+      "sni": "www.apple.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "США #5",
+      "country": "США",
+      "country_code": "US",
+      "flag": "🇺🇸",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 401
+    },
+    {
+      "uri": "vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=chrome&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp&encryption=none#%F0%9F%87%AF%F0%9F%87%B5%20%D0%AF%D0%BF%D0%BE%D0%BD%D0%B8%D1%8F%20%231%20%5BReality%5D",
+      "host": "103.137.215.121",
+      "port": 443,
+      "sni": "www.apple.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Япония #1",
+      "country": "Япония",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 427
+    },
+    {
+      "uri": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@45.144.112.55:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&security=reality&sid=c39cc7310a&sni=yahoo.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%236%20%5BReality%5D",
+      "host": "45.144.112.55",
+      "port": 443,
+      "sni": "yahoo.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "США #6",
+      "country": "США",
+      "country_code": "US",
+      "flag": "🇺🇸",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 519
+    },
+    {
+      "uri": "vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&sid=e148f71a25c7f167&type=tcp&headertype=none&host=/%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI#%F0%9F%87%B8%F0%9F%87%AC%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20%231%20%5BReality%5D",
+      "host": "66.90.116.78",
+      "port": 443,
+      "sni": "www.apple.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Сингапур #1",
       "country": "Сингапур",
       "country_code": "SG",
       "flag": "🇸🇬",
@@ -2661,25 +1476,466 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 4548
+      "ping": 734
     },
     {
-      "uri": "vless://86a34033-54ba-43d7-9a8a-ca464b3c3d3e@85.202.207.194:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.google.com&fp=chrome&pbk=jSjImoxikOHxfrvf3MCvB-zo8zLyK_TXhe_vN4nmVQw&sid=d15e50e9d81320bd&type=tcp&headerType=none#%F0%9F%87%AB%F0%9F%87%B7%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20%2311%20%5BReality%5D",
-      "host": "85.202.207.194",
+      "uri": "vless://a816c16c-e49c-4504-b57c-8b984ba79c65@203.227.191.97:443?security=reality&encryption=none&pbk=Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w&host=www.apple.com&headertype=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=48a23b8e56c6a285#%F0%9F%87%B0%F0%9F%87%B7%20%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%20%D0%9A%D0%BE%D1%80%D0%B5%D1%8F%20%231%20%5BReality%5D",
+      "host": "203.227.191.97",
       "port": 443,
-      "sni": "www.google.com",
+      "sni": "www.apple.com",
       "security": "reality",
       "protocol": "vless",
-      "name": "Франция #11",
-      "country": "Франция",
-      "country_code": "FR",
-      "flag": "🇫🇷",
+      "name": "Республика Корея #1",
+      "country": "Республика Корея",
+      "country_code": "KR",
+      "flag": "🇰🇷",
       "whitelist": true,
       "ai": [
         "chatgpt",
         "gemini"
       ],
-      "ping": 4739
+      "ping": 783
+    },
+    {
+      "uri": "vless://08e8f802-15b1-4874-8ed5-724a869a359e@163.128.99.186:443?security=reality&encryption=none&pbk=PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00&headertype=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=52cec7b7cc6880ad#%F0%9F%87%B8%F0%9F%87%AC%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20%232%20%5BReality%5D",
+      "host": "163.128.99.186",
+      "port": 443,
+      "sni": "www.apple.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Сингапур #2",
+      "country": "Сингапур",
+      "country_code": "SG",
+      "flag": "🇸🇬",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 814
+    },
+    {
+      "uri": "vless://18805ff3-b420-45de-af18-93be14024ae8@47.251.25.74:443?security=reality&encryption=none&pbk=H56cOJhw0xw76lDEpt7IuJJmVGemK6_CK34KtHwDMX8&headertype=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.amazon.com#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%237%20%5BReality%5D",
+      "host": "47.251.25.74",
+      "port": 443,
+      "sni": "www.amazon.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "США #7",
+      "country": "США",
+      "country_code": "US",
+      "flag": "🇺🇸",
+      "whitelist": true,
+      "ai": [],
+      "ping": 999
+    },
+    {
+      "uri": "vless://58c71bfc-ec29-4b4a-b255-b32d9bc4b125@38.125.120.177:443?security=reality&encryption=none&pbk=LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8&headertype=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=472c65f5eb2cec18#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%238%20%5BReality%5D",
+      "host": "38.125.120.177",
+      "port": 443,
+      "sni": "www.apple.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "США #8",
+      "country": "США",
+      "country_code": "US",
+      "flag": "🇺🇸",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 1021
+    },
+    {
+      "uri": "vless://ca678d26-5435-4d13-b378-06c4c3b070ff@5.34.177.164:443?security=reality&encryption=none&pbk=cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA&headertype=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=b2efed6d157e7bb0#%F0%9F%87%B8%F0%9F%87%AC%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20%233%20%5BReality%5D",
+      "host": "5.34.177.164",
+      "port": 443,
+      "sni": "gateway.icloud.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Сингапур #3",
+      "country": "Сингапур",
+      "country_code": "SG",
+      "flag": "🇸🇬",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 1082
+    },
+    {
+      "uri": "vless://753c69a3-c2c5-42fc-b212-d65be44eff11@186.244.245.117:443?security=reality&encryption=none&pbk=MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0&headertype=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=c5265be9bcd5c30c#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%239%20%5BReality%5D",
+      "host": "186.244.245.117",
+      "port": 443,
+      "sni": "gateway.icloud.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "США #9",
+      "country": "США",
+      "country_code": "US",
+      "flag": "🇺🇸",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 1215
+    },
+    {
+      "uri": "vless://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&encryption=none&pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&fp=random&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=0123456789abcdef#%F0%9F%87%B8%F0%9F%87%AC%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20%234%20%5BReality%5D",
+      "host": "43.163.97.118",
+      "port": 8443,
+      "sni": "www.apple.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Сингапур #4",
+      "country": "Сингапур",
+      "country_code": "SG",
+      "flag": "🇸🇬",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 2690
+    },
+    {
+      "uri": "vless://cdb5ab76-8610-45d9-b22d-dbb351e2b135@5.161.29.23:443?security=reality&encryption=none&pbk=IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk&headertype=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.python.org&sid=f79125b987dc2e81#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2310%20%5BReality%5D",
+      "host": "5.161.29.23",
+      "port": 443,
+      "sni": "www.python.org",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "США #10",
+      "country": "США",
+      "country_code": "US",
+      "flag": "🇺🇸",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 263
+    },
+    {
+      "uri": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@162.35.101.177:443?security=reality&encryption=none&pbk=UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY&headertype=none&fp=chrome&type=tcp&sni=04535dt.us8.h1clayd.click&sid=ba2a3dce62b99092#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2311%20%5BReality%5D",
+      "host": "162.35.101.177",
+      "port": 443,
+      "sni": "04535dt.us8.h1clayd.click",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "США #11",
+      "country": "США",
+      "country_code": "US",
+      "flag": "🇺🇸",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 446
+    },
+    {
+      "uri": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@162.35.101.177:443?security=reality&encryption=none&pbk=cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk&fp=chrome&type=grpc&servicename=99f2107b03f8&sni=0592efg.us8.h1clayd.click&sid=bd8f712209a9c283#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2312%20%5BReality%5D",
+      "host": "162.35.101.177",
+      "port": 443,
+      "sni": "0592efg.us8.h1clayd.click",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "США #12",
+      "country": "США",
+      "country_code": "US",
+      "flag": "🇺🇸",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 519
+    },
+    {
+      "uri": "vless://5cddd303-5908-4838-b90f-edc5044ff969@179.253.160.51:8443?security=reality&encryption=none&pbk=ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE&headertype=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nl20.zelviroi.org&sid=d81829213f791f06#%F0%9F%87%A7%F0%9F%87%B7%20%D0%91%D1%80%D0%B0%D0%B7%D0%B8%D0%BB%D0%B8%D1%8F%20%231%20%5BReality%5D",
+      "host": "179.253.160.51",
+      "port": 8443,
+      "sni": "nl20.zelviroi.org",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Бразилия #1",
+      "country": "Бразилия",
+      "country_code": "BR",
+      "flag": "🇧🇷",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 623
+    },
+    {
+      "uri": "vless://04bceda2-98aa-4de4-bdf5-868773e552bb@151.145.192.109:443?security=reality&encryption=none&pbk=W1F26bsbRDoMViVwcUoQ367J2B10WQbCMQgpgQaWeBo&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit70.eclipsecore.is&sid=d8f87a4176290377#%F0%9F%87%AD%F0%9F%87%B7%20%D0%A5%D0%BE%D1%80%D0%B2%D0%B0%D1%82%D0%B8%D1%8F%20%231%20%5BReality%5D",
+      "host": "151.145.192.109",
+      "port": 443,
+      "sni": "cdn.external.exit70.eclipsecore.is",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Хорватия #1",
+      "country": "Хорватия",
+      "country_code": "HR",
+      "flag": "🇭🇷",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 728
+    },
+    {
+      "uri": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@109.66.98.46:443?encryption=none&fp=chrome&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&security=reality&servicename=5b79e8a94241&sid=50a749f0eccb628c&sni=15b171g.nl7.h1clayd.click&type=grpc#%F0%9F%87%AE%F0%9F%87%B1%20%D0%98%D0%B7%D1%80%D0%B0%D0%B8%D0%BB%D1%8C%20%231%20%5BReality%5D",
+      "host": "109.66.98.46",
+      "port": 443,
+      "sni": "15b171g.nl7.h1clayd.click",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Израиль #1",
+      "country": "Израиль",
+      "country_code": "IL",
+      "flag": "🇮🇱",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 757
+    },
+    {
+      "uri": "vless://4fc9dc3d-0d57-49e7-9bc0-e323165241bf@8.210.92.38:443?security=reality&encryption=none&pbk=vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA&headertype=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.ebay.com&sid=d78318845237d9a9#%F0%9F%87%AD%F0%9F%87%B0%20%D0%93%D0%BE%D0%BD%D0%BA%D0%BE%D0%BD%D0%B3%20%231%20%5BReality%5D",
+      "host": "8.210.92.38",
+      "port": 443,
+      "sni": "www.ebay.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Гонконг #1",
+      "country": "Гонконг",
+      "country_code": "HK",
+      "flag": "🇭🇰",
+      "whitelist": true,
+      "ai": [
+        "gemini"
+      ],
+      "ping": 823
+    },
+    {
+      "uri": "vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@84.75.64.154:443?security=reality&encryption=none&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&headertype=none&type=tcp&sni=8d3887t.nl25.h1clayd.shop&sid=3c32e1d148f1b29c&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2313%20%5BReality%5D",
+      "host": "84.75.64.154",
+      "port": 443,
+      "sni": "8d3887t.nl25.h1clayd.shop",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "США #13",
+      "country": "США",
+      "country_code": "US",
+      "flag": "🇺🇸",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 1089
+    },
+    {
+      "uri": "vless://55bd4521-3f45-4749-9855-6f37d0140984@196.196.149.4:443?mode=gun&security=reality&encryption=none&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&fp=chrome&type=grpc&servicename=fbff9296e4c2&sni=ec5a2bg.es2.hopnode.icu&sid=5bdc33e6167b1475#%F0%9F%87%B3%F0%9F%87%AC%20%D0%9D%D0%B8%D0%B3%D0%B5%D1%80%D0%B8%D1%8F%20%231%20%5BReality%5D",
+      "host": "196.196.149.4",
+      "port": 443,
+      "sni": "ec5a2bg.es2.hopnode.icu",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Нигерия #1",
+      "country": "Нигерия",
+      "country_code": "NG",
+      "flag": "🇳🇬",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 2806
+    },
+    {
+      "uri": "vless://7072eeba-94fd-4fb3-92f2-a4506dd84cd8@31.76.91.98:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=fuji.etherhub.cc&fp=chrome&pbk=ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg&sid=bd6f67b6b2152b45&type=tcp&headertype=none#%F0%9F%87%AF%F0%9F%87%B5%20%D0%AF%D0%BF%D0%BE%D0%BD%D0%B8%D1%8F%20%232%20%5BReality%5D",
+      "host": "31.76.91.98",
+      "port": 443,
+      "sni": "fuji.etherhub.cc",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Япония #2",
+      "country": "Япония",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 4205
+    },
+    {
+      "uri": "vless://0ef50eb6-5115-4809-8092-ae42e254aa83@216.167.117.143:40410?flow=xtls-rprx-vision&fp=firefox&pbk=wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw&security=reality&sid=d24288ca&sni=explore.amd.com&encryption=none&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2314%20%5BReality%5D",
+      "host": "216.167.117.143",
+      "port": 40410,
+      "sni": "explore.amd.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "США #14",
+      "country": "США",
+      "country_code": "US",
+      "flag": "🇺🇸",
+      "whitelist": true,
+      "ai": [
+        "gemini"
+      ],
+      "ping": 164
+    },
+    {
+      "uri": "vless://814bd064-544d-4255-a070-5705c03f6da9@67.220.73.204:16016?alpn=h3&flow=xtls-rprx-vision&fp=chrome&pbk=k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0&security=reality&sid=48050fab&sni=www.apple.com&type=tcp&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2315%20%5BReality%5D",
+      "host": "67.220.73.204",
+      "port": 16016,
+      "sni": "www.apple.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "США #15",
+      "country": "США",
+      "country_code": "US",
+      "flag": "🇺🇸",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 428
+    },
+    {
+      "uri": "vless://814bd064-544d-4255-a070-5705c03f6da9@67.220.73.204:18662?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0&security=reality&sid=48050fab&sni=www.apple.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2316%20%5BReality%5D",
+      "host": "67.220.73.204",
+      "port": 18662,
+      "sni": "www.apple.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "США #16",
+      "country": "США",
+      "country_code": "US",
+      "flag": "🇺🇸",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 793
+    },
+    {
+      "uri": "vless://c597ad5d-e376-4681-9d5e-8210cdd0f59e@82.41.50.104:20057?encryption=none&fp=chrome&pbk=iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4&security=reality&sid=46e3b75cd192562a&sni=aws.amazon.com&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20%D0%AF%D0%BF%D0%BE%D0%BD%D0%B8%D1%8F%20%233%20%5BReality%5D",
+      "host": "82.41.50.104",
+      "port": 20057,
+      "sni": "aws.amazon.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Япония #3",
+      "country": "Япония",
+      "country_code": "JP",
+      "flag": "🇯🇵",
+      "whitelist": true,
+      "ai": [],
+      "ping": 972
+    },
+    {
+      "uri": "vless://003be168-dcbe-4039-84c3-4af09cf9935e@66.132.239.9:1443?flow=xtls-rprx-vision&fp=firefox&pbk=VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4&security=reality&sid=c0056ef5&sni=v1-dy.ixigua.com&type=tcp&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2317%20%5BReality%5D",
+      "host": "66.132.239.9",
+      "port": 1443,
+      "sni": "v1-dy.ixigua.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "США #17",
+      "country": "США",
+      "country_code": "US",
+      "flag": "🇺🇸",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 356
+    },
+    {
+      "uri": "vless://df194ac5-ecd9-4847-a6bf-6bf29a5fcf1f@212.80.221.206:3939?security=reality&encryption=none&pbk=dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA&headertype=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=ai.android&sid=d9a2600fdecd7be2#%F0%9F%87%AE%F0%9F%87%AA%20%D0%98%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F%20%231%20%5BReality%5D",
+      "host": "212.80.221.206",
+      "port": 3939,
+      "sni": "ai.android",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Ирландия #1",
+      "country": "Ирландия",
+      "country_code": "IE",
+      "flag": "🇮🇪",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 1948
+    },
+    {
+      "uri": "vless://d64cd1db-0720-4139-b366-ad6803ae53e3@35.212.159.236:59098?encryption=none&type=tcp&security=reality&sni=www.tesla.com&fp=chrome&pbk=4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4&sid=c7f3a060#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2318%20%5BReality%5D",
+      "host": "35.212.159.236",
+      "port": 59098,
+      "sni": "www.tesla.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "США #18",
+      "country": "США",
+      "country_code": "US",
+      "flag": "🇺🇸",
+      "whitelist": true,
+      "ai": [
+        "chatgpt"
+      ],
+      "ping": 3010
+    },
+    {
+      "uri": "vless://dc2259c4-388e-4285-ba18-df619b6672b6@82.118.16.187:443?flow=xtls-rprx-vision&fp=random&pbk=R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU&security=reality&sid=cd6065902eea7a02&sni=www.cloudflare.com&type=tcp&encryption=none#%F0%9F%87%AE%F0%9F%87%B9%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%2312%20%5BReality%5D",
+      "host": "82.118.16.187",
+      "port": 443,
+      "sni": "www.cloudflare.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Италия #12",
+      "country": "Италия",
+      "country_code": "IT",
+      "flag": "🇮🇹",
+      "whitelist": false,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 734
+    },
+    {
+      "uri": "vless://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@178.212.35.198:443?alpn=h3&fp=chrome&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q&security=reality&sid=6bdc8320&sni=www.cloudflare.com&type=tcp&encryption=none#%F0%9F%87%AE%F0%9F%87%B3%20%D0%98%D0%BD%D0%B4%D0%B8%D1%8F%20%231%20%5BReality%5D",
+      "host": "178.212.35.198",
+      "port": 443,
+      "sni": "www.cloudflare.com",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Индия #1",
+      "country": "Индия",
+      "country_code": "IN",
+      "flag": "🇮🇳",
+      "whitelist": false,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 881
     }
   ]
 }
