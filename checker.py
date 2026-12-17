@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
 """
-HappProxyHub Backend Checker (v1.5)
-- Scrapes VLESS & Trojan keys from GitHub aggregators + public Telegram channels (t.me/s/...)
-- Deduplicates & classifies whitelist-bypass candidates (Reality / TLS 443 WS/gRPC/XHTTP)
-- Fast async TCP pre-filter -> batched xray-core (25 local SOCKS5 ports)
+HappProxyHub Backend Checker (v1.5.1)
+- Scrapes VLESS & Trojan keys from verified 2026 GitHub aggregators + public Telegram channels (t.me/s/...)
+- Handles IncompleteRead on large GitHub files & strictly validates UUID / Reality pbk / sid / flow
+- Fast async TCP pre-filter -> batched xray-core (25 local SOCKS5 ports) with auto-bisect fallback on bad configs
 - Verifies real traffic (gstatic 204) + ChatGPT, Gemini, Claude availability
 - Resolves GeoIP country name (RU) & flag emoji via ip-api.com batch
-- Outputs nodes.json and 6 Happ-ready subscriptions (sub_*.txt)
+- Outputs nodes.json (ISO UTC updated_at) and 6 Happ-ready subscriptions (sub_*.txt)
 """
 
 import asyncio
 import base64
 import html
+import http.client
 import ipaddress
 import json
 import os
@@ -39,27 +40,26 @@ MAX_TCP_CANDIDATES = 450
 MAX_FINAL_NODES = 150
 HTTP_TIMEOUT = 8
 
-# GitHub open proxy aggregators (plain or base64 subscriptions)
+# Verified active GitHub proxy aggregators
 GITHUB_SOURCES = [
-    "https://raw.githubusercontent.com/barry-far/V2ray-Configs/main/Splitted-By-Protocol/vless.txt",
-    "https://raw.githubusercontent.com/barry-far/V2ray-Configs/main/Splitted-By-Protocol/trojan.txt",
-    "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/vless.txt",
-    "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/trojan.txt",
+    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt",
+    "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt",
     "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/vless.txt",
     "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/trojan.txt",
+    "https://raw.githubusercontent.com/nyeinkokoaung404/V2ray-Configs/main/Splitted-By-Protocol/vless.txt",
+    "https://raw.githubusercontent.com/nyeinkokoaung404/V2ray-Configs/main/Splitted-By-Protocol/trojan.txt",
     "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Protocols/vless.txt",
     "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Protocols/trojan.txt",
-    "https://raw.githubusercontent.com/yebekhe/TVC/main/subscriptions/xray/normal/vless",
-    "https://raw.githubusercontent.com/yebekhe/TVC/main/subscriptions/xray/normal/trojan",
-    "https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/main/githubmirror/1.txt",
-    "https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/main/githubmirror/2.txt",
+    "https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt",
+    "https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/main/config/all_configs.txt",
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt",
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Mobile.txt",
     "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/splitted/vless.txt",
     "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/splitted/trojan.txt",
 ]
 
 # Public Telegram channels scraped via https://t.me/s/<channel> (no API key needed)
 TELEGRAM_CHANNELS = [
-    "vless_v2ray_free",
     "v2ray_free_conf",
     "PrivateVPNs",
     "DirectVPN",
@@ -71,7 +71,6 @@ TELEGRAM_CHANNELS = [
     "vpn_tehran",
 ]
 
-# Common clean masking SNI domains favored for whitelist bypass
 GOOD_MASK_SNIS = (
     "yahoo.com", "microsoft.com", "apple.com", "icloud.com", "cloudflare.com",
     "amazon.com", "aws.amazon.com", "google.com", "gstatic.com", "github.com",
@@ -82,16 +81,22 @@ GOOD_MASK_SNIS = (
 )
 
 LINK_RE = re.compile(r"(?:vless|trojan)://[^\s<>\"'`]+", re.IGNORECASE)
+UUID_RE = re.compile(r"^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$")
+PBK_RE = re.compile(r"^[A-Za-z0-9_-]{42,44}=*$")
+HEX_RE = re.compile(r"^[0-9a-fA-F]{0,16}$")
 
 
 # ---------------------------------------------------------------------------
 # Helpers: Fetching & Parsing
 # ---------------------------------------------------------------------------
-def http_get_text(url: str, timeout: int = 12) -> str:
+def http_get_text(url: str, timeout: int = 12, max_bytes: int = 1_200_000) -> str:
     req = Request(url, headers={"User-Agent": USER_AGENT})
     try:
         with urlopen(req, timeout=timeout) as resp:
-            raw = resp.read()
+            try:
+                raw = resp.read(max_bytes)
+            except http.client.IncompleteRead as ir:
+                raw = ir.partial
             return raw.decode("utf-8", errors="ignore")
     except Exception:
         return ""
@@ -99,7 +104,7 @@ def http_get_text(url: str, timeout: int = 12) -> str:
 
 def maybe_decode_base64(text: str) -> str:
     stripped = text.strip()
-    if not stripped or "://" in stripped[:200]:
+    if not stripped or "://" in stripped[:250]:
         return stripped
     cleaned = re.sub(r"\s+", "", stripped)
     pad = (-len(cleaned)) % 4
@@ -131,6 +136,7 @@ def collect_all_links() -> list[str]:
     for url in GITHUB_SOURCES:
         txt = http_get_text(url, timeout=12)
         extracted = extract_links(txt)
+        print(f"   - {len(extracted):4d} links | {url.split('githubusercontent.com/')[-1]}")
         if extracted:
             links.extend(extracted)
 
@@ -140,6 +146,7 @@ def collect_all_links() -> list[str]:
         txt = http_get_text(url, timeout=12)
         extracted = extract_links(txt)
         if extracted:
+            print(f"   - {len(extracted):4d} links | t.me/s/{ch}")
             links.extend(extracted)
 
     print(f"[1/6] Raw links collected: {len(links)}")
@@ -154,30 +161,49 @@ def parse_proxy_uri(uri: str) -> dict | None:
             return None
         host = p.hostname
         port = p.port
-        user = unquote(p.username or "")
+        user = unquote(p.username or "").strip()
         if not host or not port or not user:
             return None
         if port < 1 or port > 65535:
             return None
 
-        qs = {k.lower(): v[0] for k, v in parse_qs(p.query, keep_blank_values=True).items() if v}
+        # Strict VLESS UUID validation (prevents xray-core startup crash)
+        if scheme == "vless" and not UUID_RE.match(user):
+            return None
+
+        qs = {k.lower(): v[0].strip() for k, v in parse_qs(p.query, keep_blank_values=True).items() if v}
         security = qs.get("security", "").lower()
+        if security not in ("", "none", "tls", "reality"):
+            return None
+
         net_type = qs.get("type", "tcp").lower()
+        if net_type not in ("tcp", "ws", "grpc", "httpupgrade", "xhttp", "splithttp"):
+            return None
+
         sni = qs.get("sni") or qs.get("servername") or qs.get("host") or ""
-        fp = qs.get("fp", "chrome")
+        fp = qs.get("fp", "chrome") or "chrome"
         pbk = qs.get("pbk", "")
         sid = qs.get("sid", "")
         flow = qs.get("flow", "")
-        path = qs.get("path", "/")
+        path = qs.get("path", "/") or "/"
         host_hdr = qs.get("host", "")
         service_name = qs.get("servicename", "")
 
-        if security == "reality" and not pbk:
-            return None
+        # Strict Reality validation (prevents xray-core startup crash)
+        if security == "reality":
+            if not PBK_RE.match(pbk):
+                return None
+            if sid and (not HEX_RE.match(sid) or len(sid) % 2 != 0):
+                sid = ""
+            if not sni:
+                sni = "www.microsoft.com"
 
-        # Structural whitelist-bypass heuristic:
-        # 1) VLESS Reality (strongest camouflage)
-        # 2) TLS on port 443 over WS/gRPC/XHTTP/HTTPUpgrade with valid SNI
+        # Strict flow validation
+        if flow not in ("", "xtls-rprx-vision", "xtls-rprx-vision-udp443"):
+            flow = ""
+        if flow and net_type != "tcp":
+            flow = ""
+
         is_reality = (security == "reality" and bool(pbk))
         is_stealth_443 = (
             security == "tls"
@@ -242,7 +268,6 @@ async def filter_tcp_alive(nodes: list[dict]) -> list[dict]:
         if ms > 0:
             node["tcp_ping"] = ms
             alive.append(node)
-    # Prioritize whitelist candidates and lowest TCP latency
     alive.sort(key=lambda x: (-x["priority"], x["tcp_ping"]))
     return alive[:MAX_TCP_CANDIDATES]
 
@@ -283,9 +308,6 @@ def build_xray_outbound(node: dict, tag: str) -> dict | None:
         return None
 
     net = node["type"]
-    if net not in ("tcp", "ws", "grpc", "httpupgrade", "xhttp", "splithttp"):
-        net = "tcp"
-
     stream: dict = {"network": net, "security": node["security"]}
 
     if node["security"] == "tls":
@@ -326,18 +348,7 @@ def build_xray_outbound(node: dict, tag: str) -> dict | None:
 
 
 def curl_via_socks(port: int, url: str, timeout: int = HTTP_TIMEOUT, expect_body: bool = False) -> tuple[int, int, str]:
-    cmd = [
-        "curl", "-sS", "-L",
-        "--max-time", str(timeout),
-        "--connect-timeout", "5",
-        "--socks5-hostname", f"127.0.0.1:{port}",
-        "-A", USER_AGENT,
-        "-w", "\n__CODE__:%{http_code}",
-        url,
-    ]
     if not expect_body:
-        cmd.extend(["-o", "/dev/null", "-w", "%{http_code}"])
-        # Remove duplicate -w
         cmd = [
             "curl", "-sS",
             "--max-time", str(timeout),
@@ -346,6 +357,16 @@ def curl_via_socks(port: int, url: str, timeout: int = HTTP_TIMEOUT, expect_body
             "-A", USER_AGENT,
             "-o", "/dev/null",
             "-w", "%{http_code}",
+            url,
+        ]
+    else:
+        cmd = [
+            "curl", "-sS", "-L",
+            "--max-time", str(timeout),
+            "--connect-timeout", "5",
+            "--socks5-hostname", f"127.0.0.1:{port}",
+            "-A", USER_AGENT,
+            "-w", "\n__CODE__:%{http_code}",
             url,
         ]
     start = time.perf_counter()
@@ -367,12 +388,10 @@ def curl_via_socks(port: int, url: str, timeout: int = HTTP_TIMEOUT, expect_body
 
 
 def test_single_socks_node(node: dict, port: int) -> dict | None:
-    # 1. Real connectivity check
     code, ping_ms, _ = curl_via_socks(port, "https://www.gstatic.com/generate_204", timeout=7, expect_body=False)
     if code not in (200, 204) or ping_ms <= 0:
         return None
 
-    # 2. AI service checks (ChatGPT, Gemini, Claude)
     ai_ok: list[str] = []
 
     c_code, _, c_body = curl_via_socks(port, "https://chatgpt.com/", timeout=8, expect_body=True)
@@ -392,14 +411,14 @@ def test_single_socks_node(node: dict, port: int) -> dict | None:
     return node
 
 
-async def verify_batch_with_xray(batch: list[dict]) -> list[dict]:
+async def verify_batch_with_xray(batch: list[dict], port_offset: int = 0) -> list[dict]:
     inbounds = []
     outbounds = []
     rules = []
     port_map: list[tuple[dict, int]] = []
 
     for idx, node in enumerate(batch):
-        port = BASE_SOCKS_PORT + idx
+        port = BASE_SOCKS_PORT + port_offset + idx
         in_tag = f"in_{idx}"
         out_tag = f"out_{idx}"
         ob = build_xray_outbound(node, out_tag)
@@ -424,7 +443,7 @@ async def verify_batch_with_xray(batch: list[dict]) -> list[dict]:
         return []
 
     cfg = {
-        "log": {"loglevel": "none"},
+        "log": {"loglevel": "error"},
         "inbounds": inbounds,
         "outbounds": outbounds,
         "routing": {"rules": rules},
@@ -436,20 +455,24 @@ async def verify_batch_with_xray(batch: list[dict]) -> list[dict]:
 
     proc = None
     verified = []
+    failed_startup = False
     try:
         proc = subprocess.Popen(
             [XRAY_BIN, "run", "-c", cfg_path],
             stdout=subprocess.DEVNULL,
-            stderr=subprocess.DEVNULL,
+            stderr=subprocess.PIPE,
+            text=True,
         )
         await asyncio.sleep(1.2)
         if proc.poll() is not None:
-            return []
-
-        loop = asyncio.get_running_loop()
-        tasks = [loop.run_in_executor(None, test_single_socks_node, n, p) for n, p in port_map]
-        results = await asyncio.gather(*tasks)
-        verified = [r for r in results if r is not None]
+            err_msg = (proc.stderr.read() if proc.stderr else "").strip().splitlines()
+            print(f"   [warn] xray batch ({len(batch)}) failed startup: {err_msg[-1] if err_msg else 'unknown'}")
+            failed_startup = True
+        else:
+            loop = asyncio.get_running_loop()
+            tasks = [loop.run_in_executor(None, test_single_socks_node, n, p) for n, p in port_map]
+            results = await asyncio.gather(*tasks)
+            verified = [r for r in results if r is not None]
     finally:
         if proc and proc.poll() is None:
             proc.terminate()
@@ -461,6 +484,13 @@ async def verify_batch_with_xray(batch: list[dict]) -> list[dict]:
             os.unlink(cfg_path)
         except Exception:
             pass
+
+    # Auto-bisect if one bad config broke a multi-node batch
+    if failed_startup and len(batch) > 1:
+        mid = len(batch) // 2
+        left = await verify_batch_with_xray(batch[:mid], port_offset=0)
+        right = await verify_batch_with_xray(batch[mid:], port_offset=mid)
+        return left + right
 
     return verified
 
@@ -556,12 +586,11 @@ async def main() -> None:
         seen.add(p["dedup"])
         parsed_nodes.append(p)
 
-    print(f"[2/6] Unique parsed VLESS/Trojan nodes: {len(parsed_nodes)}")
+    print(f"[2/6] Unique valid VLESS/Trojan nodes: {len(parsed_nodes)}")
     if not parsed_nodes:
         print("No nodes parsed, aborting write to preserve previous good files.")
         sys.exit(0)
 
-    # Pre-sort so whitelist & Reality candidates are tested first
     parsed_nodes.sort(key=lambda x: -x["priority"])
     tcp_alive = await filter_tcp_alive(parsed_nodes[:2500])
     print(f"[3/6] TCP-alive candidates for Xray check: {len(tcp_alive)}")
@@ -584,7 +613,6 @@ async def main() -> None:
 
     enrich_geoip(verified)
 
-    # Build clean human-readable names & rewrite URI remarks
     country_counters: dict[str, int] = {}
     out_nodes = []
     for n in verified:
