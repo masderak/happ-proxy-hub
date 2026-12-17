@@ -1,37 +1,44 @@
-name: Update Proxies
+name: Update HappProxyHub Nodes
 
 on:
   schedule:
-    - cron: '0 */2 * * *' # Запуск каждые 2 часа
-  workflow_dispatch:       # Кнопка ручного запуска
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
-  build:
+  update:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
-      - name: Checkout repo
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Python
+      - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: "3.11"
 
-      - name: Install Python dependencies
-        run: pip install aiohttp aiohttp-socks
-
-      - name: Download Xray-core
+      - name: Download latest Xray-core
         run: |
-          wget -q https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip
-          unzip -q Xray-linux-64.zip -d xray
-          chmod +x xray/xray
+          curl -sSL -o xray.zip https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip
+          unzip -o xray.zip xray
+          chmod +x xray
+          ./xray version
 
-      - name: Run Checker
-        run: python checker.py
+      - name: Run checker.py
+        run: python3 checker.py
 
-      - name: Commit and Push
+      - name: Commit and push updated nodes
         run: |
-          git config --global user.name "ProxyBot"
-          git config --global user.email "bot@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
           git add nodes.json sub_*.txt
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update proxies" && git push)
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: update proxy nodes ($(date -u '+%Y-%m-%d %H:%M UTC'))"
+            git push
+          fi
