@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-20T14:20:00Z",
-  "count": 28,
+  "updated_at": "2026-12-20T20:00:26Z",
+  "count": 25,
   "stats": {
-    "all": 28,
-    "whitelist": 27,
-    "chatgpt": 28,
+    "all": 25,
+    "whitelist": 22,
+    "chatgpt": 24,
     "gemini": 23,
     "claude": 0,
     "protocols": {
-      "shadowsocks": 26,
-      "vless": 2
+      "shadowsocks": 20,
+      "vless": 5
     }
   },
   "nodes": [
     {
-      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpER2p0VjYzYVBXM0U@67.220.73.247:443#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%231%20%5BSS%20AI%5D",
-      "host": "67.220.73.247",
+      "uri": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@173.244.56.6:443#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%231%20%5BSS%20AI%5D",
+      "host": "173.244.56.6",
       "port": 443,
       "sni": "",
       "security": "none",
@@ -29,11 +29,11 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 69
+      "ping": 107
     },
     {
-      "uri": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@173.244.56.6:443#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%232%20%5BSS%20AI%5D",
-      "host": "173.244.56.6",
+      "uri": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@173.244.56.9:443#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%232%20%5BSS%20AI%5D",
+      "host": "173.244.56.9",
       "port": 443,
       "sni": "",
       "security": "none",
@@ -47,29 +47,11 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 143
+      "ping": 114
     },
     {
-      "uri": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@173.244.56.9:443#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%233%20%5BSS%20AI%5D",
-      "host": "173.244.56.9",
-      "port": 443,
-      "sni": "",
-      "security": "none",
-      "protocol": "shadowsocks",
-      "name": "США #3",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 145
-    },
-    {
-      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpZUjhDNW5WQjRCR2dFOVJD@20.238.51.151:443#%F0%9F%87%AE%F0%9F%87%AA%20%D0%98%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F%20%231%20%5BSS%20AI%5D",
-      "host": "20.238.51.151",
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKQXRZNVdiczZMeXdNRndI@20.238.68.98:443#%F0%9F%87%AE%F0%9F%87%AA%20%D0%98%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F%20%231%20%5BSS%20AI%5D",
+      "host": "20.238.68.98",
       "port": 443,
       "sni": "",
       "security": "none",
@@ -83,25 +65,7 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 315
-    },
-    {
-      "uri": "ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.244:443#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%234%20%5BSS%20AI%5D",
-      "host": "15.204.247.244",
-      "port": 443,
-      "sni": "",
-      "security": "none",
-      "protocol": "shadowsocks",
-      "name": "США #4",
-      "country": "США",
-      "country_code": "US",
-      "flag": "🇺🇸",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 335
+      "ping": 324
     },
     {
       "uri": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.181:443#%F0%9F%87%AC%F0%9F%87%A7%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B1%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F%20%231%20%5BSS%20AI%5D",
@@ -119,7 +83,7 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 353
+      "ping": 381
     },
     {
       "uri": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.179:443#%F0%9F%87%AC%F0%9F%87%A7%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B1%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F%20%232%20%5BSS%20AI%5D",
@@ -137,61 +101,25 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 374
-    },
-    {
-      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.36.244.67:443#%F0%9F%87%AB%F0%9F%87%B7%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20%231%20%5BSS%20AI%5D",
-      "host": "13.36.244.67",
-      "port": 443,
-      "sni": "",
-      "security": "none",
-      "protocol": "shadowsocks",
-      "name": "Франция #1",
-      "country": "Франция",
-      "country_code": "FR",
-      "flag": "🇫🇷",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
       "ping": 382
     },
     {
-      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.38.82.101:443#%F0%9F%87%AB%F0%9F%87%B7%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20%232%20%5BSS%20AI%5D",
-      "host": "13.38.82.101",
+      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@52.28.72.95:443#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%231%20%5BSS%20AI%5D",
+      "host": "52.28.72.95",
       "port": 443,
       "sni": "",
       "security": "none",
       "protocol": "shadowsocks",
-      "name": "Франция #2",
-      "country": "Франция",
-      "country_code": "FR",
-      "flag": "🇫🇷",
+      "name": "Германия #1",
+      "country": "Германия",
+      "country_code": "DE",
+      "flag": "🇩🇪",
       "whitelist": true,
       "ai": [
         "chatgpt",
         "gemini"
       ],
-      "ping": 382
-    },
-    {
-      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.248.221.182:443#%F0%9F%87%AE%F0%9F%87%AA%20%D0%98%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F%20%232%20%5BSS%20AI%5D",
-      "host": "34.248.221.182",
-      "port": 443,
-      "sni": "",
-      "security": "none",
-      "protocol": "shadowsocks",
-      "name": "Ирландия #2",
-      "country": "Ирландия",
-      "country_code": "IE",
-      "flag": "🇮🇪",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 388
+      "ping": 385
     },
     {
       "uri": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443#%F0%9F%87%AC%F0%9F%87%A7%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B1%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F%20%233%20%5BSS%20AI%5D",
@@ -209,35 +137,17 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 401
+      "ping": 387
     },
     {
-      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpDSm1UQ0N4N0x0dWQ@108.181.122.170:443#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%231%20%5BSS%20AI%5D",
-      "host": "108.181.122.170",
+      "uri": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.182:443#%F0%9F%87%AC%F0%9F%87%A7%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B1%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F%20%234%20%5BSS%20AI%5D",
+      "host": "141.98.101.182",
       "port": 443,
       "sni": "",
       "security": "none",
       "protocol": "shadowsocks",
-      "name": "Нидерланды #1",
-      "country": "Нидерланды",
-      "country_code": "NL",
-      "flag": "🇳🇱",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 444
-    },
-    {
-      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.171.170.102:443#%F0%9F%87%AC%F0%9F%87%A7%20%D0%A1%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5%20%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%BE%20%231%20%5BSS%20AI%5D",
-      "host": "18.171.170.102",
-      "port": 443,
-      "sni": "",
-      "security": "none",
-      "protocol": "shadowsocks",
-      "name": "Соединенное Королевство #1",
-      "country": "Соединенное Королевство",
+      "name": "Великобритания #4",
+      "country": "Великобритания",
       "country_code": "GB",
       "flag": "🇬🇧",
       "whitelist": true,
@@ -245,29 +155,47 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 452
+      "ping": 395
     },
     {
-      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5U0drR2hyMnNLSFY@23.162.152.245:443#%F0%9F%87%AB%F0%9F%87%B7%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20%233%20%5BSS%20AI%5D",
-      "host": "23.162.152.245",
+      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@18.195.49.174:443#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%232%20%5BSS%20AI%5D",
+      "host": "18.195.49.174",
       "port": 443,
       "sni": "",
       "security": "none",
       "protocol": "shadowsocks",
-      "name": "Франция #3",
-      "country": "Франция",
-      "country_code": "FR",
-      "flag": "🇫🇷",
+      "name": "Германия #2",
+      "country": "Германия",
+      "country_code": "DE",
+      "flag": "🇩🇪",
       "whitelist": true,
       "ai": [
         "chatgpt",
         "gemini"
       ],
-      "ping": 503
+      "ping": 408
     },
     {
-      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6YmQ1T3dpVVZ0ekRFaktnNjd6K1BMMmcvdHo4a1psVjcvUHVneWRiS3VFQT0@3.250.41.2:443#%F0%9F%87%AE%F0%9F%87%AA%20%D0%98%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F%20%233%20%5BSS%20AI%5D",
-      "host": "3.250.41.2",
+      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6NHJDWHczYlFiN0lreG8zMDYyc0tOanZFeE5GM3F0QzdJWnpEcW9MZzBGOD0@52.50.111.244:443#%F0%9F%87%AE%F0%9F%87%AA%20%D0%98%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F%20%232%20%5BSS%20AI%5D",
+      "host": "52.50.111.244",
+      "port": 443,
+      "sni": "",
+      "security": "none",
+      "protocol": "shadowsocks",
+      "name": "Ирландия #2",
+      "country": "Ирландия",
+      "country_code": "IE",
+      "flag": "🇮🇪",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 413
+    },
+    {
+      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6N0hzdHVBSzMrbnZZSXJJRVBoZnFYNFhaL2RaZzEranBlZ3NBNDRDWWZNST0@54.247.42.13:443#%F0%9F%87%AE%F0%9F%87%AA%20%D0%98%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F%20%233%20%5BSS%20AI%5D",
+      "host": "54.247.42.13",
       "port": 443,
       "sni": "",
       "security": "none",
@@ -281,7 +209,25 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 519
+      "ping": 420
+    },
+    {
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuODdjTTBMdjdZM1Q@66.163.117.245:443#%F0%9F%87%AC%F0%9F%87%A7%20%D0%A1%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5%20%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%BE%20%231%20%5BSS%20AI%5D",
+      "host": "66.163.117.245",
+      "port": 443,
+      "sni": "",
+      "security": "none",
+      "protocol": "shadowsocks",
+      "name": "Соединенное Королевство #1",
+      "country": "Соединенное Королевство",
+      "country_code": "GB",
+      "flag": "🇬🇧",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 488
     },
     {
       "uri": "vless://e7d39bf9-f54a-4105-a5c1-739d67b63362@upload.appstop.link:443?encryption=none&type=tcp&security=reality&sni=upload.appstop.link&fp=chrome&pbk=VY7OrW9bT1wY2YEzVoxKl-dgZSjMjA4RLZII6uXzKxE&sid=e1f9f88c01d9a741&flow=xtls-rprx-vision#%F0%9F%87%A9%F0%9F%87%AA%20%D0%A4%D0%A0%D0%93%20%231%20%5BReality%20AI%5D",
@@ -299,65 +245,29 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 545
+      "ping": 490
     },
     {
-      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2ZGFMcVYzQWpVYjM@108.181.124.226:443#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%232%20%5BSS%20AI%5D",
-      "host": "108.181.124.226",
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpER2p0VjYzYVBXM0U@67.220.73.247:443#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%233%20%5BSS%20AI%5D",
+      "host": "67.220.73.247",
       "port": 443,
       "sni": "",
       "security": "none",
       "protocol": "shadowsocks",
-      "name": "Нидерланды #2",
-      "country": "Нидерланды",
-      "country_code": "NL",
-      "flag": "🇳🇱",
+      "name": "США #3",
+      "country": "США",
+      "country_code": "US",
+      "flag": "🇺🇸",
       "whitelist": true,
       "ai": [
         "chatgpt",
         "gemini"
       ],
-      "ping": 557
+      "ping": 508
     },
     {
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@155.117.215.18:19999#%F0%9F%87%B8%F0%9F%87%AC%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20%231%20%5BSS%20AI%5D",
-      "host": "155.117.215.18",
-      "port": 19999,
-      "sni": "",
-      "security": "none",
-      "protocol": "shadowsocks",
-      "name": "Сингапур #1",
-      "country": "Сингапур",
-      "country_code": "SG",
-      "flag": "🇸🇬",
-      "whitelist": false,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 603
-    },
-    {
-      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@18.194.239.81:443#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%231%20%5BSS%20AI%5D",
-      "host": "18.194.239.81",
-      "port": 443,
-      "sni": "",
-      "security": "none",
-      "protocol": "shadowsocks",
-      "name": "Германия #1",
-      "country": "Германия",
-      "country_code": "DE",
-      "flag": "🇩🇪",
-      "whitelist": true,
-      "ai": [
-        "chatgpt",
-        "gemini"
-      ],
-      "ping": 682
-    },
-    {
-      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MENPTDZPUC9UUTR0RDZjL2htcmJlYzdRNjFnT0RPRXE2UW5XOW1yZ1NLND0@3.250.78.235:443#%F0%9F%87%AE%F0%9F%87%AA%20%D0%98%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F%20%234%20%5BSS%20AI%5D",
-      "host": "3.250.78.235",
+      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6YmQ1T3dpVVZ0ekRFaktnNjd6K1BMMmcvdHo4a1psVjcvUHVneWRiS3VFQT0@3.250.41.2:443#%F0%9F%87%AE%F0%9F%87%AA%20%D0%98%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F%20%234%20%5BSS%20AI%5D",
+      "host": "3.250.41.2",
       "port": 443,
       "sni": "",
       "security": "none",
@@ -371,11 +281,47 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 704
+      "ping": 584
     },
     {
-      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6N0hzdHVBSzMrbnZZSXJJRVBoZnFYNFhaL2RaZzEranBlZ3NBNDRDWWZNST0@54.247.42.13:443#%F0%9F%87%AE%F0%9F%87%AA%20%D0%98%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F%20%235%20%5BSS%20AI%5D",
-      "host": "54.247.42.13",
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@155.117.215.9:19999#%F0%9F%87%B8%F0%9F%87%AC%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20%231%20%5BSS%20AI%5D",
+      "host": "155.117.215.9",
+      "port": 19999,
+      "sni": "",
+      "security": "none",
+      "protocol": "shadowsocks",
+      "name": "Сингапур #1",
+      "country": "Сингапур",
+      "country_code": "SG",
+      "flag": "🇸🇬",
+      "whitelist": false,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 595
+    },
+    {
+      "uri": "vless://78a6a052-b09d-4004-b6f0-0afcf6dba8cd@cli3211.ch2-dlw31.wcloud.su:443?encryption=none&type=tcp&security=reality&sni=cli3211.ch2-dlw31.wcloud.su&fp=chrome&pbk=qpjKZU9NAc8OQPtoi7bHOZ5hbTi0x9enWL1K2Wo4lwU&sid=5e482e2e95764cee&flow=xtls-rprx-vision#%F0%9F%87%A8%F0%9F%87%AD%20%D0%A8%D0%B2%D0%B5%D0%B9%D1%86%D0%B0%D1%80%D0%B8%D1%8F%20%231%20%5BReality%20AI%5D",
+      "host": "cli3211.ch2-dlw31.wcloud.su",
+      "port": 443,
+      "sni": "cli3211.ch2-dlw31.wcloud.su",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Швейцария #1",
+      "country": "Швейцария",
+      "country_code": "CH",
+      "flag": "🇨🇭",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 786
+    },
+    {
+      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6L2E2Tnk4enhlK0N0d2hnQkVvSzdkU2dtTFAyK2NIYUpXZmxSL2xvL0xncz0@34.244.216.184:443#%F0%9F%87%AE%F0%9F%87%AA%20%D0%98%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F%20%235%20%5BSS%20AI%5D",
+      "host": "34.244.216.184",
       "port": 443,
       "sni": "",
       "security": "none",
@@ -389,11 +335,11 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 783
+      "ping": 809
     },
     {
-      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6bWI2S2VHU0VnVnEvcndFWDRDdGpyV0VMT2VwZHNnQm9qWnlXd1ErUCtoTT0@3.250.10.240:443#%F0%9F%87%AE%F0%9F%87%AA%20%D0%98%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F%20%236%20%5BSS%20AI%5D",
-      "host": "3.250.10.240",
+      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6a0s0aVRCRjlTVUR0dmNtMEhFbmVvdEJxQWZGMzh3ajZRUjFKZG9qKzR5OD0@63.33.189.80:443#%F0%9F%87%AE%F0%9F%87%AA%20%D0%98%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F%20%236%20%5BSS%20AI%5D",
+      "host": "63.33.189.80",
       "port": 443,
       "sni": "",
       "security": "none",
@@ -407,99 +353,49 @@
         "chatgpt",
         "gemini"
       ],
-      "ping": 1090
+      "ping": 1005
     },
     {
-      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A@108.181.121.170:443#%F0%9F%87%AA%F0%9F%87%B8%20%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F%20%231%20%5BSS%20AI%5D",
-      "host": "108.181.121.170",
+      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@18.199.146.125:443#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%233%20%5BSS%20AI%5D",
+      "host": "18.199.146.125",
       "port": 443,
       "sni": "",
       "security": "none",
       "protocol": "shadowsocks",
-      "name": "Испания #1",
-      "country": "Испания",
-      "country_code": "ES",
-      "flag": "🇪🇸",
+      "name": "Германия #3",
+      "country": "Германия",
+      "country_code": "DE",
+      "flag": "🇩🇪",
       "whitelist": true,
       "ai": [
         "chatgpt",
         "gemini"
       ],
-      "ping": 691
+      "ping": 1024
     },
     {
-      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@193.29.139.235:443#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%233%20%5BSS%20AI%5D",
-      "host": "193.29.139.235",
-      "port": 443,
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@164.37.216.9:19999#%F0%9F%87%B0%F0%9F%87%AD%20%D0%9A%D0%B0%D0%BC%D0%B1%D0%BE%D0%B4%D0%B6%D0%B0%20%231%20%5BSS%20AI%5D",
+      "host": "164.37.216.9",
+      "port": 19999,
       "sni": "",
       "security": "none",
       "protocol": "shadowsocks",
-      "name": "Нидерланды #3",
-      "country": "Нидерланды",
-      "country_code": "NL",
-      "flag": "🇳🇱",
-      "whitelist": true,
+      "name": "Камбоджа #1",
+      "country": "Камбоджа",
+      "country_code": "KH",
+      "flag": "🇰🇭",
+      "whitelist": false,
       "ai": [
-        "chatgpt"
+        "chatgpt",
+        "gemini"
       ],
-      "ping": 377
+      "ping": 601
     },
     {
-      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.165:443#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%234%20%5BSS%20AI%5D",
-      "host": "82.38.31.165",
+      "uri": "vless://55bd4521-3f45-4749-9855-6f37d0140984@dc56f0g.pl6.hopnode.icu:443?encryption=none&type=grpc&security=reality&sni=dc56f0g.pl6.hopnode.icu&fp=chrome&pbk=TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E&sid=943707aa6d8f9300&serviceName=f285e2f0f29d#%F0%9F%87%AE%F0%9F%87%B9%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%231%20%5BReality%20AI%5D",
+      "host": "dc56f0g.pl6.hopnode.icu",
       "port": 443,
-      "sni": "",
-      "security": "none",
-      "protocol": "shadowsocks",
-      "name": "Нидерланды #4",
-      "country": "Нидерланды",
-      "country_code": "NL",
-      "flag": "🇳🇱",
-      "whitelist": true,
-      "ai": [
-        "chatgpt"
-      ],
-      "ping": 380
-    },
-    {
-      "uri": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.182:443#%F0%9F%87%AC%F0%9F%87%A7%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B1%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F%20%234%20%5BSS%20AI%5D",
-      "host": "141.98.101.182",
-      "port": 443,
-      "sni": "",
-      "security": "none",
-      "protocol": "shadowsocks",
-      "name": "Великобритания #4",
-      "country": "Великобритания",
-      "country_code": "GB",
-      "flag": "🇬🇧",
-      "whitelist": true,
-      "ai": [
-        "chatgpt"
-      ],
-      "ping": 383
-    },
-    {
-      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.162:443#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%235%20%5BSS%20AI%5D",
-      "host": "82.38.31.162",
-      "port": 443,
-      "sni": "",
-      "security": "none",
-      "protocol": "shadowsocks",
-      "name": "Нидерланды #5",
-      "country": "Нидерланды",
-      "country_code": "NL",
-      "flag": "🇳🇱",
-      "whitelist": true,
-      "ai": [
-        "chatgpt"
-      ],
-      "ping": 608
-    },
-    {
-      "uri": "vless://63752397-93b6-4508-960e-d02af372e220@4d4f0et.ee5.tidalnest.shop:443?encryption=none&type=tcp&security=reality&sni=4d4f0et.ee5.tidalnest.shop&fp=chrome&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a#%F0%9F%87%AE%F0%9F%87%B9%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%231%20%5BReality%20AI%5D",
-      "host": "4d4f0et.ee5.tidalnest.shop",
-      "port": 443,
-      "sni": "4d4f0et.ee5.tidalnest.shop",
+      "sni": "dc56f0g.pl6.hopnode.icu",
       "security": "reality",
       "protocol": "vless",
       "name": "Италия #1",
@@ -508,9 +404,60 @@
       "flag": "🇮🇹",
       "whitelist": true,
       "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 910
+    },
+    {
+      "uri": "vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@55661dt.nl26.hopnode.icu:443?encryption=none&type=tcp&security=reality&sni=55661dt.nl26.hopnode.icu&fp=chrome&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173#%F0%9F%87%AE%F0%9F%87%B9%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%232%20%5BReality%20AI%5D",
+      "host": "55661dt.nl26.hopnode.icu",
+      "port": 443,
+      "sni": "55661dt.nl26.hopnode.icu",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Италия #2",
+      "country": "Италия",
+      "country_code": "IT",
+      "flag": "🇮🇹",
+      "whitelist": true,
+      "ai": [
+        "chatgpt",
+        "gemini"
+      ],
+      "ping": 1122
+    },
+    {
+      "uri": "vless://63752397-93b6-4508-960e-d02af372e220@4d4f0et.ee5.tidalnest.shop:443?encryption=none&type=tcp&security=reality&sni=4d4f0et.ee5.tidalnest.shop&fp=firefox&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a#%F0%9F%87%AE%F0%9F%87%B9%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%233%20%5BReality%20AI%5D",
+      "host": "4d4f0et.ee5.tidalnest.shop",
+      "port": 443,
+      "sni": "4d4f0et.ee5.tidalnest.shop",
+      "security": "reality",
+      "protocol": "vless",
+      "name": "Италия #3",
+      "country": "Италия",
+      "country_code": "IT",
+      "flag": "🇮🇹",
+      "whitelist": true,
+      "ai": [
         "chatgpt"
       ],
-      "ping": 841
+      "ping": 825
+    },
+    {
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphZWQ2ZTY4Ny01OGE5LTQ4MzYtYmE2Mi03ZDgxODRjOTRkZjQ@43.159.3.35:36220#%F0%9F%87%AD%F0%9F%87%B0%20%D0%93%D0%BE%D0%BD%D0%BA%D0%BE%D0%BD%D0%B3%2C%20%D0%9E%D1%81%D0%BE%D0%B1%D1%8B%D0%B9%20%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9%20%D0%A0%D0%B0%D0%B9%D0%BE%D0%BD%20%D0%9A%D0%B8%D1%82%D0%B0%D1%8F%20%231%20%5BSS%5D",
+      "host": "43.159.3.35",
+      "port": 36220,
+      "sni": "",
+      "security": "none",
+      "protocol": "shadowsocks",
+      "name": "Гонконг, Особый Административный Район Китая #1",
+      "country": "Гонконг, Особый Административный Район Китая",
+      "country_code": "HK",
+      "flag": "🇭🇰",
+      "whitelist": false,
+      "ai": [],
+      "ping": 872
     }
   ]
 }
